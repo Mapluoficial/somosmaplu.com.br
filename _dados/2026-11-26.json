@@ -1,0 +1,197 @@
+{
+  "data": "2026-11-26",
+  "resumo": [
+    "Ibovespa dispara 6% e dólar cai a R$ 5,74 com a sondagem de Luiz Carlos Trabuco para a Fazenda.",
+    "Prévia da inflação desacelera para 0,22%, mas o tomate subiu quase 39% no mês.",
+    "CMN e BC aprovam regras para cortar limite de quem vive no rotativo do cartão.",
+    "Lei do ajuste fiscal é sancionada sem vetos e o fôlego de 2027 vem, de novo, do imposto.",
+    "Primeira parcela do 13º tem de cair na conta até segunda-feira (30)."
+  ],
+  "indicadores": [
+    {
+      "nome": "Selic",
+      "valor": "13,75%",
+      "obs": "ao ano"
+    },
+    {
+      "nome": "IPCA 2026",
+      "valor": "5,15%",
+      "obs": "projeção Focus"
+    },
+    {
+      "nome": "Ibovespa",
+      "valor": "176.800",
+      "obs": "fechamento de 26/11 (+6,07%)"
+    },
+    {
+      "nome": "Dólar",
+      "valor": "R$ 5,74",
+      "obs": "fechamento de 26/11"
+    }
+  ],
+  "materias": [
+    {
+      "slug": "efeito-trabuco-ibovespa-sobe-6",
+      "editoria": "Mercado",
+      "destaque": true,
+      "titulo": "Bastou o nome de um banqueiro para a Fazenda e a Bolsa subiu 6% num dia",
+      "linha_fina": "Ibovespa fecha a 176,8 mil pontos e dólar cai a R$ 5,74 depois que Lula sondou Luiz Carlos Trabuco, do Bradesco, para o ministério em 2027",
+      "img": "bolsa-20261126.jpg",
+      "img_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Ibovespa fechou esta quinta-feira (26) em alta de 6,07%, aos 176.799 pontos, maior nível do dia. O dólar caiu quase 1,4% e terminou cotado a R$ 5,744. Tudo isso num pregão de pouco volume, com as bolsas de Nova York fechadas pelo feriado de Ação de Graças.",
+        "O gatilho foi político. Segundo relatos de auxiliares do presidente, Lula sondou Luiz Carlos Trabuco, presidente do conselho de administração do Bradesco, para comandar o Ministério da Fazenda a partir de 2027, depois de um encontro fora da agenda em Brasília. Não houve convite formal, e Trabuco vai avaliar a possibilidade.",
+        "Analistas ouvidos pela CNN Brasil leram o movimento como alívio pela chance de um nome técnico, visto como mais comprometido com o ajuste das contas. A prévia da inflação abaixo do esperado, divulgada no mesmo dia, ajudou a derrubar os juros futuros.",
+        "A lição é velha: o mercado não sobe porque algo foi feito, sobe porque alguém pode vir a fazer. Se a promessa de responsabilidade fiscal não sair do papel, o humor vira na mesma velocidade."
+      ],
+      "bolso": "Dia de euforia não é sinal de compra nem de venda. Se você tem dívida ou compra em dólar, um câmbio mais baixo ajuda; quem planeja viagem ou importação pode acompanhar a cotação, mas sem apostar que ela vai durar. Nada aqui é recomendação de investimento.",
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-26-novembro-2026/"
+        }
+      ]
+    },
+    {
+      "slug": "ipca-15-novembro-tomate-39",
+      "editoria": "Juros e inflação",
+      "titulo": "Inflação desacelera para 0,22%. O tomate não recebeu o recado",
+      "linha_fina": "Prévia de novembro veio abaixo do esperado graças a passagem aérea e gasolina, mas a comida em casa subiu 2,02%",
+      "img": "tomate-20261126.jpg",
+      "img_url": "https://images.unsplash.com/photo-1582284540020-8acbe03f4924?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O IPCA-15, prévia da inflação oficial, subiu 0,22% em novembro, abaixo dos 0,32% de outubro, segundo o IBGE. Em 12 meses, o índice acumula 4,64%, e no ano, 4,38%. Economistas consultados pela Reuters esperavam 0,34%.",
+        "Quem segurou o número foram os transportes, com queda de 0,71%: passagens aéreas recuaram 9,57% e a gasolina, 1,23%. A conta de luz também caiu 0,85%, com a bandeira verde mantida.",
+        "Na mesa, a história é outra. Alimentação e bebidas subiram 1,51%, e a comida dentro de casa, 2,02%. O tomate disparou 38,92%, a cebola 17,43%, as carnes 3,65% e o arroz 3,38%. Internet (2,26%) e plano de celular (1,71%) também pesaram.",
+        "Ou seja: o índice médio melhora, mas o carrinho do supermercado, que é onde o trabalhador sente primeiro, segue mais caro. O IPCA fechado de novembro sai em 11 de dezembro."
+      ],
+      "bolso": "Troque o tomate por itens da estação ou de preço estável, como batata e leite longa vida, que caíram no mês. Compare preço por quilo entre mercados e feiras e evite estocar perecível em alta.",
+      "fontes": [
+        {
+          "nome": "Agência de Notícias IBGE",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48751-noticiaipca15novembro"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-26-novembro-2026/"
+        }
+      ]
+    },
+    {
+      "slug": "cmn-regras-rotativo-cartao-limite",
+      "editoria": "Seu bolso",
+      "titulo": "Pagou só o mínimo três vezes? O banco vai poder cortar seu limite",
+      "linha_fina": "CMN e Banco Central aprovam pacote contra o superendividamento; a maior parte das regras vale a partir de julho de 2027",
+      "img": "cartao-20261126.jpg",
+      "img_url": "https://images.unsplash.com/photo-1613243555988-441166d4d6fd?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Conselho Monetário Nacional e o Banco Central aprovaram na noite de quarta-feira (25) um conjunto de regras para frear o endividamento excessivo das famílias. Segundo o BC, o número de superendividados cresceu 75% em cinco anos.",
+        "A medida mais sentida no dia a dia: quem, nos últimos seis meses, deixar de pagar a fatura inteira em três meses diferentes e cair no rotativo terá o limite do cartão reduzido aos poucos. O cliente precisa ser avisado antes, e a restrição acaba depois de seis faturas pagas integralmente seguidas ou da quitação do rotativo.",
+        "Quem tem dívida sem garantia atrasada há 90 dias ou mais não poderá receber novos empréstimos sem garantia, mas renegociação, portabilidade, consignado e crédito com garantia continuam permitidos. A contratação de crédito também terá de ser concluída em canal seguro, como o aplicativo oficial do banco, e não por mensagem ou telefone.",
+        "Se a dívida for vendida para um fundo ou securitizadora, o banco original continua responsável por informar saldo, juros e condições de quitação. A maior parte das regras vale a partir de 1º de julho de 2027."
+      ],
+      "bolso": "Se você vem pagando só o mínimo, troque o rotativo por um parcelamento ou empréstimo mais barato agora, antes de o limite encolher. Nunca feche empréstimo por WhatsApp ou ligação: confirme tudo no app do seu banco.",
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/cmn-e-bc-anunciam-novas-regras-para-conter-endividamento-das-familias"
+        }
+      ]
+    },
+    {
+      "slug": "ajuste-fiscal-sancionado-lc-239",
+      "editoria": "Impostos",
+      "titulo": "Ajuste fiscal vira lei. Adivinhe de que lado da balança ficou o peso",
+      "linha_fina": "Lei Complementar 239 foi sancionada sem vetos: corta incentivos tributários em 20% e aumenta a base do lucro presumido, enquanto o corte de gasto fica para quando precisar",
+      "img": "calculadora-20261126.jpg",
+      "img_url": "https://images.unsplash.com/photo-1611125832047-1d7ad1e8e48f?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "Lula sancionou sem vetos na terça-feira (24) o projeto do ajuste fiscal (PLP 299/2026), publicado como Lei Complementar 239. A Câmara havia aprovado o texto do Senado na véspera, por 353 votos a 128.",
+        "Do lado da receita, a lei amplia de 10% para 20% o corte linear de benefícios e incentivos tributários federais e eleva de 10% para 20% o acréscimo sobre a presunção de lucro de empresas do lucro presumido. Na prática, a base tributada cresce sem mudar a alíquota. O governo também poderá restringir temporariamente o uso de créditos tributários para abater impostos.",
+        "Do lado da despesa, a regra permite travar mais gastos a partir de 2027, limitando o crescimento real a 2% ao ano quando for preciso para cumprir a meta. A meta de 2027 é um superávit de R$ 18,7 bilhões, depois de um 2026 que deve fechar com déficit de R$ 52 bilhões. O governo estima alívio de cerca de R$ 50 bilhões no ano que vem.",
+        "Tributaristas ouvidos pela imprensa avaliam que o pacote se apoia mais em arrecadação que em corte de despesa. Quando a empresa paga mais, o custo costuma chegar ao preço, e aí quem paga é o consumidor."
+      ],
+      "bolso": "Se você é empresário no lucro presumido, peça ao contador para refazer as contas de 2027 agora: a base de IRPJ e CSLL vai subir. Para o consumidor, vale acompanhar reajustes de serviços no começo do ano.",
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/11/24/projeto-de-ajuste-fiscal-segue-para-a-sancao-presidencial"
+        },
+        {
+          "nome": "Mix Vale",
+          "url": "https://www.mixvale.com.br/2026/11/25/lula-sanciona-plp-299-2026-sem-vetos-e-limita-creditos-tributarios/"
+        }
+      ]
+    },
+    {
+      "slug": "arrecadacao-recorde-outubro-294-bilhoes",
+      "editoria": "Contas públicas",
+      "titulo": "Governo arrecada R$ 294 bilhões em um mês, recorde. E ainda falta dinheiro",
+      "linha_fina": "Receita Federal registra o maior outubro da série, com alta real de 7,28%; no ano já são R$ 2,645 trilhões",
+      "img": "predio-20261126.jpg",
+      "img_url": "https://images.unsplash.com/photo-1523292562811-8fa7962a78c8?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A arrecadação federal somou R$ 293,975 bilhões em outubro, alta real de 7,28% sobre o mesmo mês de 2025 e o maior valor para outubro desde o início da série, em 1995, informou a Receita Federal.",
+        "De janeiro a outubro foram R$ 2,645 trilhões, crescimento real de 7%. A Receita atribui o resultado à atividade econômica, à massa salarial maior e a receitas extraordinárias, como o imposto de exportação sobre petróleo e pagamentos atípicos de IRPJ e CSLL, que renderam R$ 5,91 bilhões só em outubro.",
+        "As apostas também engordaram o caixa: o setor recolheu R$ 12,1 bilhões nos dez primeiros meses, contra R$ 8,3 bilhões no mesmo período do ano passado.",
+        "Mesmo com recorde atrás de recorde, o governo prevê fechar 2026 com déficit e acabou de aprovar uma lei que corta incentivos para arrecadar mais. O problema, ao que tudo indica, não está do lado de quem paga."
+      ],
+      "bolso": "Parte desse recorde vem do seu salário e do seu consumo. Guarde notas fiscais e comprovantes de despesas dedutíveis, como saúde e educação, para recuperar o que for possível na declaração do IR.",
+      "fontes": [
+        {
+          "nome": "O Tempo / Agência Brasil",
+          "url": "https://www.otempo.com.br/economia/2026/11/24/arrecadacao-federal-atinge-r-294-bilhoes-e-bate-recorde-para-outubro"
+        }
+      ]
+    },
+    {
+      "slug": "subsidio-diesel-prorrogado-85-bilhoes",
+      "editoria": "Consumo",
+      "titulo": "Subsídio do diesel ganha mais 30 dias. A conta do ano pode chegar a R$ 85 bilhões",
+      "linha_fina": "Fazenda confirma prorrogação dos R$ 2,12 por litro; sem a ajuda, governo diz que diesel e gasolina passariam de R$ 10",
+      "img": "petroleo-20261126.jpg",
+      "img_url": "https://images.unsplash.com/photo-1516199423456-1f1e91b06f25?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Ministério da Fazenda confirmou nesta quinta-feira (26) a prorrogação, por mais 30 dias, da subvenção de R$ 2,12 por litro de diesel vendido no país. A portaria deve sair no Diário Oficial nesta sexta-feira (27).",
+        "Segundo o ministro do Planejamento, Bruno Moretti, a extensão custa entre R$ 8 bilhões e R$ 10,5 bilhões. Somada aos cerca de R$ 75 bilhões já gastos em 2026 com subvenções e impostos zerados sobre combustíveis, a conta pode chegar a aproximadamente R$ 85 bilhões no ano.",
+        "A prorrogação só coube no orçamento porque a lei do ajuste fiscal, sancionada na terça, permitiu tirar até R$ 10,5 bilhões desse gasto do cálculo da meta de 2026. O secretário-executivo da Fazenda, Rogério Ceron, disse que sem os incentivos o diesel e a gasolina passariam de R$ 10 por litro.",
+        "O alívio na bomba é real, mas não é de graça: é pago com dinheiro público, e ninguém disse ainda como e quando ele vai acabar."
+      ],
+      "bolso": "Aproveite o preço segurado para abastecer sem pânico, mas planeje 2027 contando com combustível mais caro quando o subsídio sair. Compare postos por aplicativo e calibre os pneus: economiza combustível.",
+      "fontes": [
+        {
+          "nome": "O Povo / Agência Brasil",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/11/26/governo-prorroga-subsidio-de-rs-212-ao-diesel-por-mais-30-dias.html"
+        }
+      ]
+    },
+    {
+      "slug": "13-salario-primeira-parcela-30-novembro",
+      "editoria": "Seu bolso",
+      "titulo": "Primeira parcela do 13º vence segunda. Antes de gastar, faça a conta de janeiro",
+      "linha_fina": "Benefício deve injetar R$ 399,1 bilhões na economia em 2026, com média de R$ 3.720 por pessoa, segundo o Dieese",
+      "img": "moedas-20261126.jpg",
+      "img_url": "https://images.unsplash.com/photo-1586974710160-55f48f417990?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "Os empregadores têm até segunda-feira (30) para depositar a primeira parcela do 13º salário. A segunda parcela, que vem com os descontos de INSS e Imposto de Renda, deve ser paga até 18 de dezembro, porque o dia 20 cai num domingo.",
+        "Segundo o Dieese, o 13º vai injetar R$ 399,1 bilhões na economia em 2026, alcançando cerca de 99,7 milhões de trabalhadores, aposentados e pensionistas, com valor médio de R$ 3.720,24.",
+        "Trabalhadores com carteira e servidores ficam com R$ 287,4 bilhões, ou 72% do total; aposentados e pensionistas do INSS, com R$ 111,6 bilhões. A primeira parcela costuma vir sem descontos, o que dá a sensação de que o dinheiro rende mais do que vai render.",
+        "É dinheiro que o trabalhador ganhou, não presente do governo nem do patrão. E chega na mesma semana da Black Friday, logo antes de IPVA, IPTU e material escolar."
+      ],
+      "bolso": "Ordem sugerida: primeiro quite dívidas caras, como rotativo e cheque especial; depois reserve o valor de IPVA, IPTU e material escolar; só então pense em compras. Se a parcela não cair até 30/11, cobre o RH e, se preciso, procure o sindicato ou o Ministério do Trabalho.",
+      "fontes": [
+        {
+          "nome": "NSC Total (dados do Dieese)",
+          "url": "https://www.nsctotal.com.br/economia/13o-salario-injetara-r-399-bilhoes-na-economia-brasileira-em-2026"
+        }
+      ]
+    }
+  ]
+}
