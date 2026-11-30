@@ -1,0 +1,215 @@
+{
+  "data": "2026-11-30",
+  "resumo": [
+    "Dólar cai 4% num só dia e fecha a semana em R$ 5,52, queda de 7%.",
+    "Mercado eleva de novo a aposta de inflação para 2026, agora em 5,17%.",
+    "Governo Central tem superávit de R$ 52,3 bilhões em outubro, mas o ano ainda está no vermelho.",
+    "Desemprego fica em 5,1% e renda média do trabalho chega a R$ 3.812.",
+    "Receita paga R$ 666 milhões a 224 mil contribuintes que saíram da malha fina."
+  ],
+  "indicadores": [
+    {
+      "nome": "Selic",
+      "valor": "13,75%",
+      "obs": "ao ano"
+    },
+    {
+      "nome": "IPCA 2026",
+      "valor": "5,17%",
+      "obs": "projeção Focus"
+    },
+    {
+      "nome": "Ibovespa",
+      "valor": "176.573",
+      "obs": "fechamento de 27/11 (-0,13%)"
+    },
+    {
+      "nome": "Dólar",
+      "valor": "R$ 5,52",
+      "obs": "fechamento de 27/11"
+    }
+  ],
+  "materias": [
+    {
+      "slug": "dolar-cai-4-por-cento-semana-7",
+      "editoria": "Mercado",
+      "destaque": true,
+      "titulo": "Dólar despenca 4% num dia. Pena que o preço da gôndola não tenha a mesma pressa",
+      "linha_fina": "Moeda americana fecha sexta a R$ 5,52 e acumula queda de 7% na semana em que chegou a passar de R$ 6",
+      "img": "aviao-20261130.jpg",
+      "img_url": "https://images.unsplash.com/photo-1593182440709-4b7b56482c55?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O dólar comercial fechou a sexta-feira (27) em queda de 4%, cotado a R$ 5,515. Foi a quinta sessão seguida de baixa da moeda americana frente ao real.",
+        "Na semana, o recuo acumulado foi de 7,03%. Na segunda-feira (23), a cotação chegou a ultrapassar os R$ 6. A virada veio com a confirmação de Luiz Carlos Trabuco, presidente do conselho do Bradesco, como ministro da Fazenda a partir de 2027, o que reduziu parte do prêmio de risco cobrado sobre o Brasil.",
+        "Os juros futuros também caíram na maior parte dos vencimentos. Já o Ibovespa, depois de disparar mais de 6% na quinta, devolveu parte da euforia e fechou a sexta em leve queda de 0,13%, aos 176.573 pontos, ainda com alta de 6,13% na semana.",
+        "Para quem paga a conta, câmbio mais baixo costuma demorar a chegar ao preço de eletrônicos, remédios importados e passagens. E o mercado ainda projeta dólar de R$ 5,60 no fim do ano, segundo o Boletim Focus desta segunda."
+      ],
+      "bolso": "Vai viajar ou tem conta em dólar para pagar? Compre a moeda aos poucos, em vez de tudo de uma vez, para fazer um preço médio. Compare o IOF e o spread do cartão com o de contas globais antes de fechar. Câmbio vira rápido: o que caiu 7% numa semana pode subir na outra.",
+      "fontes": [
+        {
+          "nome": "Suno Notícias",
+          "url": "https://www.suno.com.br/noticias/ibovespa-hoje-27-novembro-trabuco-dolar-queda/"
+        },
+        {
+          "nome": "InfoMoney (Boletim Focus)",
+          "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
+        }
+      ]
+    },
+    {
+      "slug": "focus-ipca-2026-517",
+      "editoria": "Juros e inflação",
+      "titulo": "Mercado aposta em mais inflação pela segunda semana. O seu salário segue sem aposta nenhuma",
+      "linha_fina": "Focus eleva IPCA de 2026 para 5,17% e de 2027 para 5,19%; Selic projetada continua em 13,75%",
+      "img": "feira-20261130.jpg",
+      "img_url": "https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Boletim Focus, divulgado pelo Banco Central nesta segunda-feira (30), mostrou que os economistas elevaram de 5,15% para 5,17% a projeção para o IPCA de 2026. É a segunda semana seguida de alta.",
+        "Para 2027, a expectativa subiu de 5,12% para 5,19%, sétima semana consecutiva de elevação. O IGP-M, índice que costuma reajustar aluguéis, deve fechar 2026 em 6,80%, ante 6,33% na semana anterior.",
+        "A projeção para a Selic no fim do ano ficou em 13,75%, e a de 2027, em 13%. A estimativa de crescimento do PIB em 2026 foi mantida em 1,70%, mas a de 2027 caiu de 1% para 0,90%.",
+        "Na prática, o mercado espera inflação acima do teto por mais tempo e juros altos por mais tempo também. É a combinação que encarece tanto o carrinho quanto a parcela."
+      ],
+      "bolso": "Contrato de aluguel vence em breve? Veja qual índice corrige o valor: com o IGP-M projetado em 6,80%, vale negociar com o proprietário a troca pelo IPCA ou um percentual fixo. E evite crédito caro: com Selic em 13,75%, rotativo e cheque especial são as dívidas que mais crescem.",
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
+        }
+      ]
+    },
+    {
+      "slug": "superavit-outubro-523-bilhoes",
+      "editoria": "Contas públicas",
+      "titulo": "Superávit recorde em outubro. Graças ao petróleo e ao seu Imposto de Renda, claro",
+      "linha_fina": "Governo Central fecha o mês com saldo de R$ 52,3 bilhões, mas ainda acumula déficit de R$ 37,9 bilhões no ano",
+      "img": "brasilia-20261130.jpg",
+      "img_url": "https://images.unsplash.com/photo-1625795785654-5f676fa27d81?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "As contas do Governo Central (Tesouro, Previdência e Banco Central) tiveram superávit primário de R$ 52,3 bilhões em outubro, informou o Tesouro Nacional na sexta-feira (27). O mercado esperava R$ 43,4 bilhões.",
+        "Foi o maior saldo nominal para um mês de outubro desde 1997. A receita líquida cresceu 5,6% acima da inflação, puxada por petróleo e gás natural, Imposto de Renda e IPI. A despesa total ficou praticamente estável, com queda de 30,8% nos gastos discricionários, como investimentos e custeio.",
+        "No acumulado de janeiro a outubro, porém, o resultado ainda é um déficit de R$ 37,9 bilhões, menor que os R$ 63,7 bilhões do mesmo período de 2025. Em 12 meses, o rombo equivale a 0,27% do PIB.",
+        "Em resumo: o caixa melhorou porque entrou mais dinheiro, não porque o governo passou a gastar menos com a máquina. A conta segue do lado de quem paga imposto."
+      ],
+      "bolso": "Superávit de um mês não muda a sua declaração. Se você tem rendimentos extras em 2026 (aluguel, freela, investimentos), já separe os comprovantes e use o carnê-leão quando for o caso, para não cair na malha fina em 2027.",
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/contas-do-governo-tem-superavit-de-r-523-bilhoes-em-outubro"
+        }
+      ]
+    },
+    {
+      "slug": "lula-ajustes-gastar-a-toa",
+      "editoria": "Contas públicas",
+      "titulo": "Governo descobre que não pode \"gastar à toa\". Só faltou dizer onde vai cortar",
+      "linha_fina": "Lula admite ajustes no quarto mandato, descarta mexer em benefícios dos mais pobres e na educação",
+      "img": "tesoura-20261130.jpg",
+      "img_url": "https://images.unsplash.com/photo-1503792501406-2c40da09e1e2?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O presidente Luiz Inácio Lula da Silva afirmou na sexta-feira (27), em Niterói (RJ), que o governo terá de fazer \"ajustes\" em seu quarto mandato e que, para crescer, \"a gente não pode gastar dinheiro à toa\", segundo a Reuters.",
+        "No mesmo discurso, disse que \"não haverá hipótese\" de cortar benefícios dos mais pobres ou recursos da educação. O ajuste citado foi o de tirar benefícios de quem não tem direito a recebê-los.",
+        "A fala veio um dia depois do anúncio de Luiz Carlos Trabuco como ministro da Fazenda a partir de 2027. Segundo a InfoMoney, o futuro ministro já defendeu revisão da proteção social e da Previdência, enquanto o presidente resiste a mudanças em benefícios e despesas obrigatórias.",
+        "Sem detalhar onde o corte vai acontecer, a promessa de ajuste continua sendo isso: promessa. E a experiência mostra que, quando o governo fala em equilibrar as contas, o caminho mais curto costuma passar pelo bolso do contribuinte."
+      ],
+      "bolso": "Recebe algum benefício do governo? Mantenha o Cadastro Único e os dados no Meu INSS atualizados: pentes-finos costumam bloquear pagamentos por cadastro desatualizado, mesmo de quem tem direito.",
+      "fontes": [
+        {
+          "nome": "InfoMoney / Reuters",
+          "url": "https://www.infomoney.com.br/politica/lula-diz-que-tera-de-fazer-ajustes-porque-governo-nao-pode-gastar-a-toa/"
+        }
+      ]
+    },
+    {
+      "slug": "desemprego-51-renda-3812",
+      "editoria": "Seu bolso",
+      "titulo": "Desemprego na mínima e renda em alta. Agora só falta sobrar algo depois do imposto",
+      "linha_fina": "Taxa fica em 5,1% no trimestre até outubro; rendimento médio real chega a R$ 3.812, alta de 3,5% em um ano",
+      "img": "capacetes-20261130.jpg",
+      "img_url": "https://images.unsplash.com/photo-1662309376159-b95fb193d96b?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A taxa de desemprego ficou em 5,1% no trimestre encerrado em outubro, segundo a Pnad Contínua divulgada pelo IBGE na sexta-feira (27). O resultado iguala a mínima da série histórica e fica 0,3 ponto abaixo do mesmo período de 2025.",
+        "O país tinha 5,6 milhões de pessoas desocupadas e 103,7 milhões de ocupados. O rendimento real habitual chegou a R$ 3.812, alta de 1% no trimestre e de 3,5% em um ano.",
+        "A subutilização da força de trabalho caiu para 12,7%, e o número de desalentados, quem desistiu de procurar emprego, ficou em 2,4 milhões. O total de trabalhadores por conta própria se manteve em 26,1 milhões.",
+        "Mercado de trabalho aquecido dá poder de barganha a quem trabalha. O problema é que, com inflação projetada acima de 5%, parte do ganho real escorre pelo caminho até o supermercado."
+      ],
+      "bolso": "Com desemprego baixo, é hora de negociar: pesquise quanto o mercado paga pela sua função e leve números para a conversa de aumento. Se mudar de emprego, compare o pacote inteiro (vale-refeição, plano de saúde, PLR), não só o salário.",
+      "fontes": [
+        {
+          "nome": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/economia/desemprego-fica-em-51-no-trimestre-encerrado-em-outubro-aponta-ibge/"
+        }
+      ]
+    },
+    {
+      "slug": "malha-fina-lote-novembro-666-milhoes",
+      "editoria": "Impostos",
+      "titulo": "Receita devolve R$ 666 milhões. É o seu dinheiro, que ela segurou por meses",
+      "linha_fina": "Lote da malha fina de novembro paga 223.793 contribuintes nesta segunda-feira (30)",
+      "img": "calculadora-20261130.jpg",
+      "img_url": "https://images.unsplash.com/photo-1611125832047-1d7ad1e8e48f?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A Receita Federal paga nesta segunda-feira (30) o lote da malha fina de novembro, que inclui restituições residuais de anos anteriores. São R$ 666,28 milhões para 223.793 contribuintes.",
+        "Do total, R$ 382,97 milhões vão para quem tem prioridade legal: idosos, pessoas com deficiência ou doença grave e professores. Outros 133.162 contribuintes entraram por terem usado a declaração pré-preenchida ou escolhido receber via Pix.",
+        "O dinheiro cai na conta ou na chave Pix do tipo CPF informada na declaração. Quem não estiver na lista pode tirar o extrato no e-CAC e, se houver pendência, enviar uma declaração retificadora para entrar nos próximos lotes.",
+        "Vale lembrar: restituição não é presente. É imposto pago a mais, que volta corrigido pela Selic depois de meses no caixa do governo."
+      ],
+      "bolso": "Consulte em \"Meu Imposto de Renda\" no site ou app da Receita. Se o depósito não cair por conta encerrada, o valor fica disponível por um ano no Banco do Brasil. E em 2027 use a pré-preenchida com Pix: isso dá prioridade na fila.",
+      "fontes": [
+        {
+          "nome": "O Povo / Agência Brasil",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/11/30/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda.html"
+        }
+      ]
+    },
+    {
+      "slug": "bandeira-verde-dezembro-conta-luz",
+      "editoria": "Consumo",
+      "titulo": "Bandeira verde em dezembro: a chuva fez o que o governo não fez pela sua conta de luz",
+      "linha_fina": "Aneel mantém a bandeira sem cobrança extra pelo terceiro mês seguido",
+      "img": "lampada-20261130.jpg",
+      "img_url": "https://images.unsplash.com/photo-1448745799564-e2c1ed534c94?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde para dezembro, a terceira seguida. Com ela, não há cobrança adicional na conta de luz.",
+        "Segundo a agência, o período chuvoso melhorou o nível dos reservatórios e a geração das hidrelétricas, o que reduz a necessidade de acionar termelétricas, mais caras.",
+        "Para comparação, a bandeira amarela acrescenta R$ 1,88 a cada 100 kWh consumidos; a vermelha patamar 1, R$ 4,46; e a vermelha patamar 2, R$ 7,87.",
+        "Bandeira verde não significa conta barata: a tarifa base, os encargos e os impostos continuam lá. Só não tem o extra deste mês."
+      ],
+      "bolso": "Dezembro é mês de ar-condicionado e luzes de Natal. Prefira enfeites de LED, deixe o ar em 23 °C e limpe os filtros. A bandeira verde ajuda, mas quem define o tamanho da conta é o consumo em kWh.",
+      "fontes": [
+        {
+          "nome": "Imirante / Agência Brasil",
+          "url": "https://m.imirante.com/noticias/brasil/2026/11/27/conta-luz-tera-bandeira-tarifaria-verde-dezembro"
+        }
+      ]
+    },
+    {
+      "slug": "black-friday-2026-ticket-medio-cai",
+      "editoria": "Empresas",
+      "titulo": "Black Friday fatura R$ 5,45 bilhões. O consumidor comprou mais e gastou menos por pedido",
+      "linha_fina": "Pedidos sobem 10,5%, faturamento cresce só 3% e tíquete médio cai para R$ 519,79",
+      "img": "caixas-20261130.jpg",
+      "img_url": "https://images.unsplash.com/photo-1624137527136-66e631bdaa0e?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A Black Friday de 2026 movimentou R$ 5,45 bilhões no comércio eletrônico, alta de 3% sobre 2025, segundo dados da Confi, da Neotrust, divulgados pela CNN Brasil.",
+        "Foram 10,49 milhões de pedidos, 10,5% a mais. O tíquete médio, porém, caiu 5,5%, de R$ 549,83 para R$ 519,79. Somando a véspera, quinta e sexta movimentaram R$ 8,39 bilhões.",
+        "Eletrodomésticos lideraram, com R$ 794,1 milhões, seguidos por telefonia e moda. Beleza e perfumaria cresceu 21,2%, enquanto eletrônicos recuaram 18,4%.",
+        "O retrato é de um consumidor mais seletivo: compra mais vezes, mas de olho no preço. Com juros altos, parcelar o que é caro ficou menos tentador."
+      ],
+      "bolso": "Comprou parcelado na Black Friday? Anote todas as parcelas numa planilha antes da fatura chegar e confira se o total cabe no orçamento de janeiro, que já vem com IPVA, IPTU e material escolar. Arrependeu de compra online? Você tem 7 dias para desistir pelo Código de Defesa do Consumidor.",
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/negocios/black-friday-tem-leve-alta-no-faturamento-e-soma-r-545-bi-diz-pesquisa/"
+        }
+      ]
+    }
+  ]
+}
