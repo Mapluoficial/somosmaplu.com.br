@@ -1,0 +1,197 @@
+{
+  "data": "2026-12-02",
+  "resumo": [
+    "PIB recua 0,4% no terceiro trimestre, primeira queda desde 2021 e pior que o esperado.",
+    "Trabuco promete ajuste fiscal sem dizer onde vai cortar; Planalto discute nova rodada.",
+    "Ibovespa cai 2,08% no primeiro pregão de dezembro e dólar volta a R$ 5,59.",
+    "Petróleo chega a US$ 95 com minas no Estreito de Ormuz e diesel volta ao radar.",
+    "Receita libera o \"CNPJ técnico\" para pessoas físicas; obrigação começa em 2027."
+  ],
+  "indicadores": [
+    {
+      "nome": "Selic",
+      "valor": "13,75%",
+      "obs": "ao ano"
+    },
+    {
+      "nome": "IPCA 2026",
+      "valor": "5,17%",
+      "obs": "projeção Focus"
+    },
+    {
+      "nome": "Ibovespa",
+      "valor": "174.631",
+      "obs": "fechamento de 01/12 (-2,08%)"
+    },
+    {
+      "nome": "Dólar",
+      "valor": "R$ 5,59",
+      "obs": "fechamento de 01/12"
+    }
+  ],
+  "materias": [
+    {
+      "slug": "pib-terceiro-trimestre-cai-0-4",
+      "editoria": "Empresas",
+      "destaque": true,
+      "titulo": "PIB encolhe 0,4%. Com juro de 13,75%, a economia fez exatamente o que o juro manda",
+      "linha_fina": "Primeira queda trimestral desde 2021 vem pior que o esperado, puxada por serviços e investimento",
+      "img": "fabrica-20261202.jpg",
+      "img_url": "https://images.unsplash.com/photo-1496247749665-49cf5b1022e9?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Produto Interno Bruto (PIB) caiu 0,4% no terceiro trimestre de 2026 em relação ao segundo, informou o IBGE nesta quarta-feira (2). É a primeira retração trimestral desde 2021. O mercado esperava queda de cerca de 0,3%.",
+        "Os serviços, maior setor da economia, recuaram 0,4%. O consumo das famílias caiu 0,1% e os investimentos (formação bruta de capital fixo) tiveram queda de 0,7%. Do outro lado, a agropecuária cresceu 0,6% e a indústria, 1%.",
+        "Na comparação com o terceiro trimestre de 2025, o PIB ainda cresceu 1,1%. Em 12 meses, a alta acumulada é de 2%, e de janeiro a setembro, de 1,9%.",
+        "Com a Selic em 13,75% ao ano, crédito caro segura consumo e investimento. Quem sente primeiro é quem depende de venda e de emprego, não quem decide o tamanho do gasto público."
+      ],
+      "bolso": "Economia desacelerando é hora de reforçar a reserva de emergência: o ideal é ter de 3 a 6 meses de despesas guardados em aplicação com liquidez diária. Evite assumir parcelas longas agora e priorize quitar dívidas com juros mais altos.",
+      "fontes": [
+        {
+          "nome": "IstoÉ",
+          "url": "https://istoe.com.br/pib-brasil-cai-04-terceiro-trimestre-2026-ibge"
+        }
+      ]
+    },
+    {
+      "slug": "trabuco-discurso-febraban-ajuste",
+      "editoria": "Contas públicas",
+      "titulo": "Trabuco promete ajuste fiscal. A lista do que vai ser cortado ficou para outro almoço",
+      "linha_fina": "Futuro ministro defende metas fiscais e queda de juros na Febraban; Planalto discute nova rodada de ajuste",
+      "img": "congresso-20261202.jpg",
+      "img_url": "https://images.unsplash.com/photo-1625426078245-6911839409dd?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "Em seu primeiro discurso como futuro ministro da Fazenda, na terça-feira (1º), no almoço anual da Febraban em São Paulo, Luiz Carlos Trabuco afirmou que \"responsabilidade fiscal não é uma escolha de ocasião\". Ele listou três compromissos: cumprir as metas fiscais, conter o avanço das despesas e estabilizar a dívida pública.",
+        "Trabuco defendeu a coordenação entre política fiscal e monetária para abrir espaço à queda dos juros e disse que a decisão sobre a Selic cabe ao Banco Central. Também afirmou que os programas sociais serão preservados. Não apresentou, porém, quais gastos serão limitados, valores nem cronograma.",
+        "No mesmo dia, uma nova proposta de ajuste fiscal entrou na pauta da reunião de líderes do governo no Planalto. Segundo a IstoÉ Dinheiro, o presidente Lula deve decidir até esta quarta-feira (2) se envia algo ao Congresso ainda este ano. A bancada do PT na Câmara resiste: \"Não há segunda etapa de ajuste fiscal\", disse o líder Pedro Uczai.",
+        "A Bolsa caiu mais de 2% no dia, num pregão marcado por realização de lucros e falta de clareza sobre as medidas. Promessa de ajuste a gente já conhece; resta saber se, desta vez, o corte começa pela máquina ou, de novo, pelo bolso de quem paga imposto."
+      ],
+      "bolso": "Enquanto o ajuste não sai do papel, não conte com alívio rápido nos juros. Se vai financiar algo em 2027, simule o custo com a Selic no patamar atual e só feche se a parcela couber mesmo sem queda de juros.",
+      "fontes": [
+        {
+          "nome": "Jornal Grande Bahia",
+          "url": "https://jornalgrandebahia.com.br/2026/12/em-primeiro-discurso-como-futuro-ministro-da-fazenda-trabuco-defende-ajuste-fiscal-reducao-dos-juros-e-dialogo-entre-os-poderes/"
+        },
+        {
+          "nome": "IstoÉ Dinheiro",
+          "url": "https://istoedinheiro.com.br/novo-ajuste-fiscal-reuniao-lideres-planalto-01-12-2026"
+        }
+      ]
+    },
+    {
+      "slug": "ibovespa-cai-2-dezembro-dolar-559",
+      "editoria": "Mercado",
+      "titulo": "Bastou o discurso sem números para a Bolsa devolver parte da festa",
+      "linha_fina": "Ibovespa cai 2,08% no primeiro pregão de dezembro; dólar sobe a R$ 5,59",
+      "img": "chuva-20261202.jpg",
+      "img_url": "https://images.unsplash.com/photo-1509635022432-0220ac12960b?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Ibovespa fechou a terça-feira (1º) em queda de 2,08%, aos 174.631 pontos, no primeiro pregão de dezembro. O dólar subiu 0,30% e terminou cotado a R$ 5,586.",
+        "Os grandes bancos lideraram a queda: Itaú recuou 3,72% e Bradesco, 3,43%. Banco do Brasil foi na contramão e subiu 2,46%. O minério de ferro atingiu o menor preço em 18 meses na bolsa de Dalian, na China.",
+        "Segundo analistas ouvidos pelo TMC, a queda veio principalmente da realização de lucros depois da forte alta de novembro, e não de uma fuga do Brasil. Investidores também ficaram sem clareza sobre as medidas que a nova equipe econômica pretende adotar.",
+        "Na semana anterior, a indicação de Trabuco havia feito a Bolsa subir mais de 6% num só dia e o dólar cair 7% na semana. O mercado se anima com nome, mas cobra número."
+      ],
+      "bolso": "Oscilação de 2% num dia é normal em Bolsa. Se você investe para o longo prazo, não venda no susto; se não aguenta ver o saldo cair, talvez sua reserva devesse estar em renda fixa. Nada aqui é recomendação de investimento.",
+      "fontes": [
+        {
+          "nome": "Aciara",
+          "url": "https://aciara.com.br/dolar-fecha-ibovespa-tem-queda/"
+        },
+        {
+          "nome": "TMC",
+          "url": "https://tmc.com.br/economia/ibovespa-queda-trabuco-ajuste-fiscal-dezembro-2026/"
+        }
+      ]
+    },
+    {
+      "slug": "petroleo-95-ormuz-diesel",
+      "editoria": "Consumo",
+      "titulo": "Petróleo vai a US$ 95. Adivinha quem vai sentir na bomba primeiro",
+      "linha_fina": "Minas atingem petroleiros no Estreito de Ormuz; Brasil importa cerca de 25% do diesel que consome",
+      "img": "petroleo-20261202.jpg",
+      "img_url": "https://images.unsplash.com/photo-1516199423456-1f1e91b06f25?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O barril do petróleo Brent chegou a US$ 95 nesta quarta-feira (2), o maior patamar em semanas, depois que três petroleiros atingiram minas navais ao tentar deixar o Estreito de Ormuz, segundo a Marinha da Guarda Revolucionária do Irã. Só na terça, o contrato subiu mais de US$ 4.",
+        "O Brasil importa cerca de 25% do diesel que consome, o que deixa parte do abastecimento exposta ao preço internacional. O diesel já havia subido 7% em um mês e chegado a R$ 7,35 por litro em outubro. A Petrobras reajustou o querosene de aviação em 0,8% na terça.",
+        "Na gasolina, a pressão imediata é menor: segundo a Abicom, o preço da Petrobras está de 9% a 10% acima do equivalente importado. A estatal não segue obrigatoriamente a paridade internacional desde maio de 2023.",
+        "A Instituição Fiscal Independente (IFI) do Senado estima que, com o barril a US$ 100, o IPCA de 2026 teria pressão extra de 0,58 ponto percentual. Diesel mais caro encarece o frete, e o frete chega a tudo o que está na prateleira."
+      ],
+      "bolso": "Use aplicativos de comparação de preço antes de abastecer e confira se o etanol compensa no seu carro (vale a pena quando custa até cerca de 70% do preço da gasolina). Calibrar pneus e evitar arrancadas bruscas também reduz o consumo.",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/02/petroleo-sobe-us-95-ataque-estreito-ormuz"
+        }
+      ]
+    },
+    {
+      "slug": "cnpj-tecnico-pessoa-fisica-2027",
+      "editoria": "Impostos",
+      "titulo": "Agora a pessoa física também ganha CNPJ. É a reforma tributária chegando de mansinho",
+      "linha_fina": "Receita libera o cadastro do \"CNPJ técnico\" para autônomos, profissionais liberais e quem aluga imóveis; obrigação começa em 2027",
+      "img": "papeis-20261202.jpg",
+      "img_url": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A Receita Federal liberou na segunda-feira (30) a inscrição no chamado CNPJ técnico, oficialmente o cadastro de Pessoa Física com Atividade Econômica. Ele serve para identificar quem terá obrigações com o IBS e a CBS, os novos tributos sobre consumo criados pela reforma tributária.",
+        "Entram na primeira leva profissionais liberais e autônomos sujeitos à obrigação, como médicos, advogados, engenheiros e consultores, além de pessoas físicas com operações imobiliárias tributáveis. No caso de aluguel, a regra alcança quem tem mais de três imóveis locados e receita acima de R$ 240 mil no ano anterior.",
+        "O cadastro não transforma a pessoa física em empresa e, por si só, não muda as regras do Imposto de Renda. Nanoempreendedores e produtores rurais dentro dos limites estão dispensados até 2028. A inscrição e a emissão de documentos fiscais eletrônicos passam a ser obrigatórias em 1º de janeiro de 2027.",
+        "O governo vende a reforma como simplificação. Na prática, o contribuinte ganha mais um cadastro, mais uma obrigação e mais um prazo para não perder."
+      ],
+      "bolso": "Se você é autônomo, profissional liberal ou tem vários imóveis alugados, confira com seu contador se entra na obrigação. A inscrição é feita pelo Portal de Serviços da Receita, com conta gov.br. Não espere janeiro para descobrir.",
+      "fontes": [
+        {
+          "nome": "CNPL",
+          "url": "https://www.cnpl.org.br/cnpj-tecnico-receita-federal-deve-liberar-novo-cadastro-para-pessoas-fisicas-desde-segunda-feira-30-11/"
+        }
+      ]
+    },
+    {
+      "slug": "igp-m-novembro-124-aluguel",
+      "editoria": "Seu bolso",
+      "titulo": "IGP-M sobe 1,24% no mês. O tomate de R$ 35 agora quer entrar no seu aluguel",
+      "linha_fina": "Índice usado em contratos de locação acumula 6,26% em 12 meses",
+      "img": "chaves-20261202.jpg",
+      "img_url": "https://images.unsplash.com/photo-1643804926339-e94f0a655185?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Índice Geral de Preços - Mercado (IGP-M), calculado pela FGV, subiu 1,24% em novembro, depois de alta de 1,47% em outubro. Em 12 meses, o índice acumula 6,26%.",
+        "Os preços ao produtor (IPA) subiram 1,62% no mês, e os preços ao consumidor (IPC), 0,39%. Tomate e cebola tiveram as maiores altas nos dois índices, com efeito do El Niño sobre as safras. O quilo do tomate chegou a R$ 35 no varejo em novembro.",
+        "Em 12 meses, os alimentos in natura no atacado subiram 27%. O IGP-M ainda é o índice de reajuste de muitos contratos de aluguel.",
+        "Quem tem contrato fazendo aniversário em dezembro deve receber um boleto com reajuste de cerca de 6,26%, acima dos 5,17% projetados para o IPCA do ano."
+      ],
+      "bolso": "Aluguel vence em dezembro? Antes de aceitar o reajuste cheio, proponha ao proprietário trocar o IGP-M pelo IPCA ou um percentual fixo. Mostre os números: inquilino bom e pontual também é valor para quem aluga.",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/28/igp-m-sobe-novembro-tomate-cebola"
+        }
+      ]
+    },
+    {
+      "slug": "salario-minimo-2027-decreto-dezembro",
+      "editoria": "Seu bolso",
+      "titulo": "Salário mínimo de 2027 sai em dezembro. Previsão: R$ 120 a mais, antes da mordida da inflação",
+      "linha_fina": "Orçamento prevê R$ 1.741; valor final depende do INPC até novembro e de decreto presidencial",
+      "img": "moedas-20261202.jpg",
+      "img_url": "https://images.unsplash.com/photo-1585143790814-b40d4b829e4a?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O valor do salário mínimo de 2027 será definido por decreto presidencial em dezembro e passa a valer em 1º de janeiro. A proposta de Orçamento enviada ao Congresso prevê R$ 1.741, alta de cerca de 7,4% sobre os atuais R$ 1.621.",
+        "A regra soma a inflação medida pelo INPC de dezembro de 2025 a novembro de 2026 ao crescimento real do PIB de dois anos antes, limitado a 2,5% acima da inflação pelo arcabouço fiscal. A projeção oficial usa INPC de 4,93% e PIB de 2025 de 2,3%.",
+        "Se confirmado, quem ganha o piso terá R$ 120 a mais por mês. Benefícios do INSS acima do mínimo são corrigidos só pelo INPC, sem ganho real. A margem de 35% do consignado sobe de R$ 567,35 para R$ 609,35.",
+        "O número final depende do INPC de novembro, que o IBGE ainda vai divulgar."
+      ],
+      "bolso": "Aposentado com consignado: o aumento da margem não é dinheiro sobrando. Antes de pegar mais crédito em janeiro, veja quanto da renda já está comprometido. Empregador doméstico: prepare o orçamento para o novo piso e os encargos a partir de janeiro.",
+      "fontes": [
+        {
+          "nome": "Mix Vale",
+          "url": "https://www.mixvale.com.br/2026/11/04/salario-minimo-de-2027-sera-fixado-por-decreto-em-dezembro-de-2026/"
+        }
+      ]
+    }
+  ]
+}
