@@ -56,7 +56,7 @@ def rodape():
     return f'''<footer class="rod"><div class="w"><div class="rod-in"><a class="marca" href="/"><i>{LOGO}</i><span>MAPLU</span></a>
 <p>Economia e o seu bolso, com fonte em cada número e sem medo de dizer o óbvio: quem paga a conta é você.</p></div>
 <p class="peq">Atualizado toda manhã. Textos próprios da MAPLU, com links para as fontes originais em cada matéria. Imagens ilustrativas de bancos de uso livre (Unsplash e Pexels). Cotações ao vivo: AwesomeAPI, com atraso, apenas informativas. Nada aqui é recomendação de investimento.</p>
-<p class="peq">© {ano} MAPLU · <a href="{INSTA}" target="_blank" rel="noopener">@somosmaplu</a> · <a href="/sistema.html">Sistema de Gestão MAPLU</a> · <a href="{SISTEMA}">Entrar no sistema</a> · <a href="/feed.xml">RSS</a></p></div></footer>
+<p class="peq">© {ano} MAPLU · <a href="{INSTA}" target="_blank" rel="noopener">@somosmaplu</a> · <a href="/sistema.html">Sistema de Gestão MAPLU</a> · <a href="{SISTEMA}">Entrar no sistema</a> · <a href="/feed.xml">RSS</a> · <a href="/privacidade.html">Privacidade</a></p></div></footer>
 <script src="/cotacoes.js" defer></script></body></html>'''
 
 
@@ -153,6 +153,20 @@ def pagina_sistema(d):
     return h
 
 
+def pagina_privacidade(d):
+    h = head('Política de privacidade | MAPLU', 'Como o portal MAPLU usa cookies e dados de navegação.', '/privacidade.html') + topo(d)
+    h += '''<main class="w"><article class="mat"><span class="ed">Institucional</span><h1>Política de privacidade</h1>
+<p class="lf">Como o portal MAPLU usa cookies e dados de navegação.</p><div class="corpo">
+<p>O portal MAPLU não pede cadastro e não coleta nome, e-mail, telefone ou documentos de quem lê as matérias.</p>
+<p><b>Cookies de medição.</b> Se você clicar em "Aceitar" no aviso de cookies, usamos o Google Analytics para contar visitas de forma agregada: quais páginas foram lidas, por quanto tempo, de que tipo de aparelho e de onde veio o acesso (por exemplo, Instagram ou Google). Esses dados servem só para decidir quais assuntos cobrir. Se você clicar em "Recusar", nenhum cookie de medição é carregado.</p>
+<p><b>Serviços de terceiros.</b> O site carrega fontes do Google Fonts e cotações da AwesomeAPI. Esses serviços recebem dados técnicos da conexão, como o endereço IP, para funcionar.</p>
+<p><b>Seus direitos (LGPD).</b> Você pode mudar sua escolha a qualquer momento <a href="#" onclick="window.mapluCookies&&mapluCookies();return false">clicando aqui</a> ou limpando os dados do navegador para este site. Para dúvidas ou pedidos sobre seus dados, fale com a gente pelo Instagram <a href="https://www.instagram.com/somosmaplu/" target="_blank" rel="noopener">@somosmaplu</a>.</p>
+<p><b>Sistema de Gestão MAPLU.</b> O sistema em sistema.somosmaplu.com.br tem termos e regras de dados próprios, apresentados no cadastro.</p>
+<p class="por">Última atualização: ''' + data_curta(d) + '''</p>
+</div></article></main>''' + rodape()
+    return h
+
+
 def main():
     dias = [json.load(open(f)) for f in sorted(glob.glob('_dados/*.json'), reverse=True)]
     hoje = dias[0]
@@ -164,6 +178,7 @@ def main():
             open('.' + u, 'w').write(pagina_materia(dd, m)); urls.append(u)
     open('arquivo.html', 'w').write(pagina_arquivo(dias))
     open('sistema.html', 'w').write(pagina_sistema(hoje['data'])); urls.append('/sistema.html')
+    open('privacidade.html', 'w').write(pagina_privacidade(hoje['data'])); urls.append('/privacidade.html')
     open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{SITE}{u}</loc></url>' for u in urls) + '</urlset>')
     itens = ''
     for dd in dias[:5]:
