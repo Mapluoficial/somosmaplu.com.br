@@ -1,0 +1,175 @@
+{
+  "data": "2026-12-06",
+  "resumo": [
+    "Dólar sobe 3,5% na semana e fecha a R$ 5,71; Ibovespa cai pelo quarto pregão seguido.",
+    "Pacote fiscal fica para segunda-feira, e mercado segue esperando o primeiro número.",
+    "Copom decide os juros na quarta (9); aposta é manter a Selic em 13,75%.",
+    "Economistas já falam em risco de recessão em 2027 depois da queda do PIB.",
+    "Confederações vão ao STF pedir adiamento da reforma tributária, que começa em janeiro."
+  ],
+  "indicadores": [
+    {
+      "nome": "Selic",
+      "valor": "13,75%",
+      "obs": "ao ano"
+    },
+    {
+      "nome": "IPCA 2026",
+      "valor": "5,17%",
+      "obs": "projeção Focus"
+    },
+    {
+      "nome": "Ibovespa",
+      "valor": "170.284",
+      "obs": "fechamento de 04/12 (-0,25%)"
+    },
+    {
+      "nome": "Dólar",
+      "valor": "R$ 5,71",
+      "obs": "fechamento de 04/12"
+    }
+  ],
+  "materias": [
+    {
+      "slug": "dolar-sobe-35-semana-571",
+      "editoria": "Mercado",
+      "destaque": true,
+      "titulo": "A lua de mel acabou: dólar sobe 3,5% na semana enquanto o pacote fiscal não chega",
+      "linha_fina": "Moeda fecha a R$ 5,71 na quinta alta seguida; Ibovespa perde 3,56% na semana",
+      "img": "mala-20261206.jpg",
+      "img_url": "https://images.unsplash.com/photo-1663030083159-5a58ca80c4ef?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O dólar comercial fechou a sexta-feira (4) em alta de 0,40%, a R$ 5,708. Foi o quinto pregão seguido de valorização, com ganho de 3,5% na semana, segundo O Tempo. Na semana anterior, a moeda havia caído 7% com a indicação de Luiz Carlos Trabuco para a Fazenda.",
+        "O Ibovespa caiu 0,25%, aos 170.284 pontos, a quarta queda consecutiva. Na semana, o índice recuou 3,56%, devolvendo boa parte da alta de 6,13% da semana anterior.",
+        "A cautela veio principalmente do lado fiscal: a apresentação do novo pacote de medidas, prevista para sexta, foi adiada. Lá fora, o relatório de emprego dos Estados Unidos mostrou o fechamento de 6 mil vagas em novembro, contra expectativa de criação de 90 mil.",
+        "O recado do mercado é simples: nome bom anima por uma semana, mas o câmbio volta a subir quando o governo não mostra a conta."
+      ],
+      "bolso": "Dólar subindo pesa em eletrônicos, remédios importados e viagens. Se tem compra em moeda estrangeira marcada, divida em etapas para fazer preço médio e evite deixar tudo para a última hora. Nada aqui é recomendação de investimento.",
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/economia/2026/12/4/dolar-fecha-acima-de-r-5-70-e-sobe-3-5-na-semana"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/04/dolar-sobe-bolsa-cai-pacote-fiscal-adiado"
+        }
+      ]
+    },
+    {
+      "slug": "pacote-fiscal-adiado-segunda",
+      "editoria": "Contas públicas",
+      "titulo": "Pacote fiscal adiado de novo. Pelo menos o prazo do boleto do contribuinte nunca atrasa",
+      "linha_fina": "Medidas para conter a dívida devem ser apresentadas na segunda (7); pisos de saúde e educação ficaram de fora",
+      "img": "ampulheta-20261206.jpg",
+      "img_url": "https://images.unsplash.com/photo-1518281361980-b26bfd556770?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O novo bloco de medidas fiscais do governo, que tem como objetivo conter o crescimento da dívida pública, estava previsto para sexta-feira (4) e foi adiado. Segundo o Poder360, citado pela TV Sim Brasil, a expectativa é que seja apresentado na segunda-feira (7).",
+        "O governo manteve as regras atuais dos pisos constitucionais de saúde e educação, o que frustrou parte dos investidores. Também não está claro se o pacote será votado antes do recesso do Congresso.",
+        "Em novembro, a Câmara já havia aprovado um primeiro ajuste fiscal de R$ 50,1 bilhões. O futuro ministro da Fazenda, Luiz Carlos Trabuco, informou que já iniciou sua saída do Bradesco.",
+        "Ajuste que deixa de fora as maiores despesas e ainda atrasa a apresentação ajuda a explicar a semana ruim do câmbio. Para quem paga imposto, a pergunta continua a mesma: o corte vai sair da máquina ou do bolso?"
+      ],
+      "bolso": "Enquanto Brasília não decide, planeje 2027 sem contar com queda rápida de juros nem de impostos. Revise assinaturas e gastos recorrentes agora, antes das contas de janeiro (IPVA, IPTU, material escolar).",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/04/dolar-sobe-bolsa-cai-pacote-fiscal-adiado"
+        }
+      ]
+    },
+    {
+      "slug": "copom-9-dezembro-selic-1375",
+      "editoria": "Juros e inflação",
+      "titulo": "Copom decide os juros na quarta. Spoiler: a parcela do seu cartão não vai cair",
+      "linha_fina": "Mercado espera manutenção da Selic em 13,75% na última reunião do ano",
+      "img": "colunas-20261206.jpg",
+      "img_url": "https://images.unsplash.com/photo-1618158253462-50411a07e4bb?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Comitê de Política Monetária (Copom) do Banco Central se reúne na terça (8) e anuncia na quarta-feira (9) a decisão sobre a taxa básica de juros. É a última reunião de 2026. Os juros dos Estados Unidos também serão decididos no mesmo dia.",
+        "A Selic está em 13,75% ao ano desde o corte de setembro e foi mantida em novembro. A mediana do Boletim Focus aponta manutenção agora; a estimativa mais baixa do mercado é de 13,50%.",
+        "Para o fim de 2027, o Focus projeta Selic de 13%. A inflação esperada é de 5,17% em 2026 e 5,19% em 2027, acima do teto da meta.",
+        "Com dólar subindo, inflação acima da meta e pacote fiscal sem data firme, o espaço para cortar juros fica pequeno. A conta de juro alto continua chegando para quem tem dívida."
+      ],
+      "bolso": "Com a Selic em 13,75%, um CDB a 100% do CDI rende cerca de R$ 1.126 líquidos em um ano para cada R$ 10 mil, segundo simulação da Rankia, bem acima da poupança. Do outro lado, troque dívida cara (rotativo, cheque especial) por crédito mais barato assim que puder.",
+      "fontes": [
+        {
+          "nome": "Rankia",
+          "url": "https://rankia.com.br/copom-9-dezembro-2026-selic-13-75-cenarios-renda-fixa/"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/04/dolar-sobe-bolsa-cai-pacote-fiscal-adiado"
+        }
+      ]
+    },
+    {
+      "slug": "risco-recessao-2027-economistas",
+      "editoria": "Empresas",
+      "titulo": "Depois do PIB negativo, economistas já pronunciam a palavra proibida: recessão",
+      "linha_fina": "XP corta projeção de crescimento de 2027 de 1% para 0,3%; algumas casas já veem economia encolhendo",
+      "img": "cadeiras-20261206.jpg",
+      "img_url": "https://images.unsplash.com/photo-1507878866276-a947ef722fee?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "Depois da queda de 0,4% do PIB no terceiro trimestre, economistas passaram a ver risco maior de recessão em 2027, segundo reportagem do Estadão Conteúdo publicada pelo Seu Dinheiro. A XP cortou a projeção de crescimento do ano que vem de 1% para 0,3%.",
+        "O consenso ainda prevê duas contrações trimestrais em 2027, mas não seguidas, o que não configuraria recessão técnica. Quatro ou cinco instituições, porém, já projetam queda de até 0,3% do PIB no ano.",
+        "Entre os motivos citados estão os juros altos e o crédito restrito, a inflação mais alta corroendo o poder de compra, a retirada de estímulos fiscais e a menor geração de empregos. Para o Itaú, famílias mais endividadas tornam o consumo mais sensível às condições financeiras.",
+        "Economia esfriando com juro alto e imposto subindo é a combinação que mais aperta quem vive de salário e quem tem pequeno negócio."
+      ],
+      "bolso": "Se o seu emprego ou a sua empresa dependem de consumo, monte agora uma reserva de 3 a 6 meses de despesas. Evite trocar de carro ou financiar imóvel no impulso e priorize quitar dívidas com juros mais altos.",
+      "fontes": [
+        {
+          "nome": "Seu Dinheiro / Estadão Conteúdo",
+          "url": "https://www.seudinheiro.com/2026/economia/da-desaceleracao-a-recessao-economistas-veem-risco-crescente-para-a-economia-brasileira-em-2027-mlim/"
+        }
+      ]
+    },
+    {
+      "slug": "stf-reforma-tributaria-adiamento",
+      "editoria": "Impostos",
+      "titulo": "Faltam 26 dias para a reforma tributária e ninguém sabe a alíquota. Agora o STF que resolva",
+      "linha_fina": "Toffoli dá cinco dias para governo e Congresso explicarem pendências; CBS pode ficar em 11,3%, acima dos 9,21% que empresas esperavam",
+      "img": "martelo-20261206.jpg",
+      "img_url": "https://images.unsplash.com/photo-1589391886645-d51941baf7fb?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), deu na quarta-feira (2) cinco dias corridos para que o Ministério da Fazenda, a Receita Federal, o Congresso e o Comitê Gestor do IBS prestem informações sobre uma ação que pede o adiamento da reforma tributária. Ele ainda não decidiu o pedido de liminar.",
+        "A ação foi proposta pelas confederações da agricultura (CNA), do comércio (CNC) e do transporte (CNT). Elas apontam 13 pendências de regulamentação e pedem que o regime de transição de 2026 continue valendo até que tudo seja resolvido. Como alternativa, sugerem que 2027 seja um ano de adaptação, sem multas por falhas operacionais.",
+        "O novo sistema começa em 1º de janeiro de 2027. O TCU aprovou em outubro o cálculo da alíquota de referência da CBS em 11,3%, e o Senado tem até 15 de dezembro para fixar o percentual. As empresas planejavam com 9,21%.",
+        "Segundo estudo da CNC, sem solução, cerca de R$ 42,7 bilhões por mês do capital de giro do comércio e dos serviços podem ser afetados, com custo extra de R$ 10,4 bilhões em 2027. A promessa era simplificar; por enquanto, quem paga a conta da incerteza é quem produz e vende."
+      ],
+      "bolso": "Tem empresa ou é autônomo? Converse agora com seu contador sobre emissão de nota, crédito de IBS/CBS e capital de giro para janeiro. Pessoa física: atenção a reajustes de preços no começo de 2027 conforme as empresas repassarem a nova alíquota.",
+      "fontes": [
+        {
+          "nome": "Tribuna do Sertão",
+          "url": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/03/1036417-toffoli-da-prazo-ao-governo-sobre-adiamento-da-reforma-tributaria"
+        }
+      ]
+    },
+    {
+      "slug": "segunda-parcela-13-dezembro-2026",
+      "editoria": "Seu bolso",
+      "titulo": "Segunda parcela do 13º chega até o dia 18. O Leão e o INSS já reservaram a parte deles",
+      "linha_fina": "Como 20 de dezembro cai num domingo, especialistas recomendam pagamento até sexta (18); descontos ficam todos nesta parcela",
+      "img": "presente-20261206.jpg",
+      "img_url": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A lei prevê o pagamento da segunda parcela do 13º salário até 20 de dezembro, que em 2026 cai num domingo. Segundo a Gazeta do Povo, especialistas divergem: um entende que o depósito deve ser feito até sexta-feira (18), último dia útil antes; outro avalia que, sem norma coletiva em sentido contrário, pode ficar para a segunda-feira seguinte.",
+        "Na segunda parcela, a empresa desconta o adiantamento pago em novembro e aplica INSS e Imposto de Renda. O INSS incide sobre o valor total do 13º, não só sobre o saldo, por isso essa parcela costuma vir bem menor que a primeira.",
+        "Horas extras, comissões e adicionais entram pela média do ano. Aposentados e pensionistas do INSS seguem calendário próprio.",
+        "Em caso de atraso, o trabalhador pode cobrar por escrito, procurar o sindicato ou denunciar ao Ministério do Trabalho. A empresa deve pagar juros pelo atraso."
+      ],
+      "bolso": "Antes de gastar, reserve parte do 13º para as contas de janeiro (IPVA, IPTU, material escolar) e para quitar dívidas caras. Confira no holerite se o desconto de INSS e IR está certo e consulte a convenção da sua categoria para saber a data exata.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/segunda-parcela-do-13o-qual-e-o-prazo-em-2026-e-o-que-pode-ser-descontado/"
+        }
+      ]
+    }
+  ]
+}
