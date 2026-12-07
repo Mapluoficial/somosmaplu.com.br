@@ -1,0 +1,179 @@
+{
+  "data": "2026-12-07",
+  "resumo": [
+    "Governo deve enviar hoje pacote fiscal de até R$ 80 bilhões, com mais imposto para bancos e grandes produtores rurais.",
+    "Dívida bruta chega a 83,7% do PIB e conta de juros passa de R$ 1,2 trilhão em 12 meses.",
+    "CNC prevê Natal com vendas só 0,4% maiores e menos vagas temporárias.",
+    "Diesel e gás de cozinha caem nos postos; gasolina fica parada em R$ 6,47.",
+    "Copom decide a Selic na quarta e IPCA de novembro sai na sexta: semana decisiva para o crédito."
+  ],
+  "indicadores": [
+    {
+      "nome": "Selic",
+      "valor": "13,75%",
+      "obs": "ao ano"
+    },
+    {
+      "nome": "IPCA 2026",
+      "valor": "5,17%",
+      "obs": "projeção Focus de 30/11"
+    },
+    {
+      "nome": "Ibovespa",
+      "valor": "170.284",
+      "obs": "fechamento de 04/12 (-0,25%)"
+    },
+    {
+      "nome": "Dólar",
+      "valor": "R$ 5,71",
+      "obs": "fechamento de 04/12"
+    }
+  ],
+  "materias": [
+    {
+      "slug": "pacote-fiscal-80-bilhoes-bancos-agro",
+      "editoria": "Impostos",
+      "destaque": true,
+      "titulo": "Vem aí o ajuste de até R$ 80 bilhões, quase todo do lado da receita. Adivinha quem paga no fim",
+      "linha_fina": "Pacote previsto para hoje sobe a CSLL dos bancos para 25% e cria IR mínimo de 10% para grandes produtores rurais; gasto ganha gatilho de 2%",
+      "img": "cofre-20261207.jpg",
+      "img_url": "https://images.unsplash.com/photo-1582139329536-e7284fece509?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O governo deve encaminhar ao Congresso nesta segunda-feira (7) um novo pacote fiscal com impacto estimado entre R$ 70 bilhões e R$ 80 bilhões, segundo a Revista Fórum, que atribui as informações à equipe econômica e ao Planalto. Até a publicação desta edição, o texto oficial não havia sido divulgado.",
+        "Do lado da receita, a Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos subiria de 20% para 25%, e produtores rurais com renda anual acima de R$ 600 mil passariam a ter alíquota mínima de 10% de Imposto de Renda. Do lado do gasto, uma PEC criaria um gatilho que limita o crescimento real das despesas a 2% sempre que a dívida bruta estiver em alta, além de um pente-fino em benefícios sociais.",
+        "Ficam de fora os pisos de saúde e educação, a Previdência, o BPC e a regra de valorização do salário mínimo. A ideia é que a PEC comece pelo Senado e as mudanças tributárias sigam por projeto de lei na Câmara, com votação antes da análise do Orçamento de 2027, prevista para 17 de dezembro.",
+        "Imposto sobre banco não fica no banco: costuma voltar ao cliente em forma de tarifa e juro. E imposto sobre o campo tende a aparecer no preço da comida. Mais uma vez, o ajuste começa pela arrecadação, não pela máquina."
+      ],
+      "bolso": "Se o aumento da CSLL passar, fique de olho em tarifas e juros do seu banco em 2027. Compare pacotes de serviços, migre para contas digitais sem tarifa quando fizer sentido e negocie taxas de empréstimo antes de renovar.",
+      "fontes": [
+        {
+          "nome": "Revista Fórum",
+          "url": "https://revistaforum.com.br/politica/lula-novo-ajuste-fiscal-lucros-bancos-latifundios"
+        },
+        {
+          "nome": "Leia Sempre Brasil",
+          "url": "https://leiasemprebrasil.com.br/2026/12/07/governo-lula-prepara-pacote-fiscal-de-ate-r-80-bilhoes-com-aumento-de-impostos-sobre-bancos-e-grandes-produtores-rurai/"
+        }
+      ]
+    },
+    {
+      "slug": "divida-bruta-837-juros-12-trilhao",
+      "editoria": "Contas públicas",
+      "titulo": "R$ 1,2 trilhão só de juros em um ano. É isso que o governo paga para rolar a própria conta",
+      "linha_fina": "Dívida bruta sobe a 83,7% do PIB em outubro, o maior nível em cinco anos",
+      "img": "moedas-20261207.jpg",
+      "img_url": "https://images.unsplash.com/photo-1768207450151-30c0bf8e8091?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A dívida bruta do governo geral chegou a 83,7% do PIB em outubro, alta de 0,8 ponto percentual em relação a setembro (82,9%), segundo dados do Banco Central. É o nível mais alto em cinco anos.",
+        "Os juros nominais pagos pelo setor público somaram R$ 1,216 trilhão em 12 meses, o equivalente a 9,03% do PIB, o maior patamar desde setembro de 2003. No período anterior, eram R$ 987,2 bilhões.",
+        "Em outubro, o setor público consolidado teve superávit primário de R$ 49,1 bilhões. Mesmo assim, em 12 meses o resultado primário ainda é um déficit de R$ 53,5 bilhões. A dívida líquida ficou em 69,7% do PIB.",
+        "Na prática, o gasto com juros já é muito maior do que qualquer economia que os pacotes prometem. Enquanto a dívida crescer, o país paga juro alto, e quem financia isso é o contribuinte."
+      ],
+      "bolso": "Juro alto para o governo também significa juro alto para você. Antes de parcelar compras de fim de ano, compare o custo efetivo total (CET) e prefira pagar à vista com desconto.",
+      "fontes": [
+        {
+          "nome": "Diário do Comércio",
+          "url": "https://diariodocomercio.com.br/economia/divida-bruta-do-brasil-pib/"
+        }
+      ]
+    },
+    {
+      "slug": "natal-2026-vendas-04-cnc",
+      "editoria": "Consumo",
+      "titulo": "Natal de bolso apertado: vendas devem crescer só 0,4%, quase empate com 2025",
+      "linha_fina": "CNC projeta R$ 103,7 bilhões em vendas e 103,3 mil vagas temporárias, 1,5 mil a menos que no ano passado",
+      "img": "natal-20261207.jpg",
+      "img_url": "https://images.unsplash.com/photo-1512474932049-78ac69ede12c?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "As vendas do varejo no Natal de 2026 devem crescer apenas 0,4% sobre o ano passado e movimentar R$ 103,7 bilhões, ante R$ 103,3 bilhões em 2025, segundo projeção da Confederação Nacional do Comércio (CNC).",
+        "Vestuário e acessórios devem responder por R$ 36,3 bilhões, hiper e supermercados por R$ 32,4 bilhões e artigos de uso pessoal e doméstico por R$ 17,9 bilhões.",
+        "A previsão é de 103,3 mil vagas temporárias, 1,5 mil a menos do que no ano passado. A CNC atribui o resultado fraco ao aperto no orçamento das famílias, com juros altos e endividamento: 81,6% das famílias tinham dívidas em outubro.",
+        "Com Selic em 13,75%, o 13º salário vai mais para pagar conta do que para encher a sacola de presentes."
+      ],
+      "bolso": "Defina um teto de gastos para os presentes antes de ir às compras e evite o rotativo do cartão. Amigo secreto e presentes coletivos ajudam a manter a tradição sem estourar o orçamento.",
+      "fontes": [
+        {
+          "nome": "Brasil em Folhas",
+          "url": "https://brasilemfolhas.com.br/2026/12/vendas-do-varejo-no-natal-devem-subir-0-4-em-2026/"
+        }
+      ]
+    },
+    {
+      "slug": "super-quarta-copom-ipca-novembro",
+      "editoria": "Juros e inflação",
+      "titulo": "Semana decisiva para o seu crédito: Copom na quarta, inflação na sexta",
+      "linha_fina": "Mercado espera Selic mantida em 13,75%; IPCA de novembro sai na sexta (11) com projeção perto de 0,30%",
+      "img": "ampulheta-20261207.jpg",
+      "img_url": "https://images.unsplash.com/photo-1501139083538-0139583c060f?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Copom anuncia na quarta-feira (9) a última decisão de juros de 2026. A expectativa é de manutenção da Selic em 13,75% ao ano; a mediana do Boletim Focus aponta esse número, e a estimativa mais baixa do mercado é de 13,50%. O Federal Reserve, banco central dos Estados Unidos, decide no mesmo dia.",
+        "Segundo o BlockTrends, o mercado vai prestar atenção ao comunicado, em especial à linguagem sobre inflação de serviços e ao balanço de riscos, o que pode indicar quando os cortes voltam.",
+        "Na sexta-feira (11), o IBGE divulga o IPCA de novembro. A projeção citada é de alta de cerca de 0,30% no mês, com acumulado em 12 meses perto de 4,8%. No mesmo dia sai o IBC-Br de outubro, prévia do PIB calculada pelo Banco Central.",
+        "Com pacote fiscal ainda em discussão e dólar acima de R$ 5,70, a chance de alívio nos juros neste ano é pequena. Quem tem dívida no cartão ou no cheque especial continua pagando a conta mais cara."
+      ],
+      "bolso": "Juro parado em 13,75% mantém a renda fixa atrativa e o crédito caro. Se tem dívida no rotativo ou no cheque especial, procure trocar por um empréstimo pessoal ou consignado com taxa menor antes do fim do ano. Nada aqui é recomendação de investimento.",
+      "fontes": [
+        {
+          "nome": "BlockTrends",
+          "url": "https://blocktrends.com.br/super-quarta-dezembro-copom-fed-ipca-juros-2027/"
+        },
+        {
+          "nome": "Rankia",
+          "url": "https://rankia.com.br/copom-9-dezembro-2026-selic-13-75-cenarios-renda-fixa/"
+        }
+      ]
+    },
+    {
+      "slug": "inadimplencia-371-bilhoes-recorde",
+      "editoria": "Seu bolso",
+      "titulo": "R$ 280 bilhões em contas atrasadas das famílias. O juro de 442% do rotativo agradece",
+      "linha_fina": "Inadimplência de famílias e empresas bate recorde de R$ 371 bilhões; 84,6 milhões de brasileiros estão negativados",
+      "img": "cartao-20261207.jpg",
+      "img_url": "https://images.unsplash.com/photo-1613243555988-441166d4d6fd?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "As dívidas vencidas há mais de 90 dias somaram R$ 371 bilhões no terceiro trimestre de 2026, alta de 26,7% em um ano, segundo levantamento da FecomercioSP com dados do Banco Central divulgado pela TV Sim Brasil.",
+        "Das famílias são R$ 280,6 bilhões, alta de 28,7%. A taxa de inadimplência das pessoas físicas subiu de 4,9% para 6% em um ano. Nas empresas, o valor chegou a R$ 90,5 bilhões, e a taxa passou de 2,8% para 3,3%.",
+        "Pessoas físicas pagam entre 37% e 38% ao ano em média no crédito, e o rotativo do cartão chegou a 442,4% ao ano em junho. Em outubro, a Serasa contava 84,6 milhões de negativados, alta de 5,1% em 12 meses.",
+        "Com Selic em 13,75% e economia esfriando, quem atrasa uma conta entra numa bola de neve difícil de parar. O 13º chega em boa hora para quem conseguir usá-lo para sair dela."
+      ],
+      "bolso": "Se está com conta atrasada, use o 13º para quitar primeiro a dívida com juros mais altos (rotativo e cheque especial). Feirões de renegociação costumam dar descontos grandes à vista; confira a proposta no canal oficial do credor e nunca pague boleto recebido por mensagem sem verificar.",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil / FecomercioSP",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/24/inadimplencia-familias-empresas-bate-recorde-371-bi"
+        }
+      ]
+    },
+    {
+      "slug": "anp-diesel-gas-caem-gasolina-647",
+      "editoria": "Seu bolso",
+      "titulo": "Diesel e botijão ficam um pouco mais baratos. A gasolina segue parada em R$ 6,47",
+      "linha_fina": "Levantamento da ANP mostra queda de 0,4% no diesel S-10 e de 0,8% no gás de cozinha na semana",
+      "img": "bomba-20261207.jpg",
+      "img_url": "https://images.unsplash.com/photo-1654334036171-e01e52b2ce8e?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O preço médio do diesel S-10 caiu 0,4% na semana e ficou em R$ 7,19 por litro, segundo levantamento da Agência Nacional do Petróleo (ANP) referente ao período de 29 de novembro a 5 de dezembro.",
+        "O botijão de gás de cozinha (GLP de 13 kg) recuou 0,8%, para R$ 115,11 em média. A gasolina ficou estável em R$ 6,47 por litro.",
+        "As diferenças regionais continuam grandes: o levantamento encontrou diesel S-10 a até R$ 9,99 no Sudeste, gasolina a até R$ 8,99 no Norte e botijão a até R$ 161 no Sul.",
+        "A trégua é pequena e pode durar pouco: na semana passada, o petróleo chegou a US$ 95 com as minas no Estreito de Ormuz, e o Brasil importa cerca de um quarto do diesel que consome."
+      ],
+      "bolso": "Com diferença de preço tão grande entre postos e revendas, pesquise antes de abastecer ou comprar o botijão. Aplicativos de comparação e a consulta de preços da ANP mostram os valores por cidade.",
+      "fontes": [
+        {
+          "nome": "Brasil 247 / ANP",
+          "url": "https://www.brasil247.com/economia/diesel-s-10-e-gas-de-cozinha-tem-queda-enquanto-gasolina-mantem-estabilidade"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/02/petroleo-sobe-us-95-ataque-estreito-ormuz"
+        }
+      ]
+    }
+  ]
+}
