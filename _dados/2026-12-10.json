@@ -1,0 +1,169 @@
+{
+  "data": "2026-12-10",
+  "resumo": [
+    "Câmara aprova o PL 6.155 por 361 a 122: CSLL dos bancos vai a 25%, big techs pagam 5% e LCI/LCA novas passam a ter IR de 5% a partir de 2027.",
+    "Governo prorroga até 31 de dezembro os impostos federais zerados na gasolina e no etanol: desconto de R$ 0,89 por litro de gasolina A.",
+    "Bolsa Família de dezembro cai hoje para todas as 19,1 milhões de famílias, de uma vez só; valor mínimo é de R$ 691.",
+    "Depois do Copom e do Fed, o dólar sobe para perto de R$ 5,71 e a Bolsa cai quase 1% pela manhã.",
+    "Amanhã sai o IPCA de novembro: a prévia veio em 0,22% e a inflação em 12 meses está em 4,64%, acima do teto da meta."
+  ],
+  "indicadores": [
+    {
+      "nome": "Selic",
+      "valor": "13,75%",
+      "obs": "ao ano"
+    },
+    {
+      "nome": "IPCA 2026",
+      "valor": "5,18%",
+      "obs": "projeção Focus de 07/12"
+    },
+    {
+      "nome": "Ibovespa",
+      "valor": "168.112",
+      "obs": "fechamento de 09/12 (+0,23%)"
+    },
+    {
+      "nome": "Dólar",
+      "valor": "R$ 5,68",
+      "obs": "fechamento de 09/12"
+    }
+  ],
+  "materias": [
+    {
+      "slug": "camara-aprova-pl-6155-bancos-big-techs-lci-lca",
+      "editoria": "Impostos",
+      "destaque": true,
+      "titulo": "Câmara aprova a conta: banco paga mais, big tech paga 5% e até a LCI isenta entrou na fila do Leão",
+      "linha_fina": "PL 6.155 passa por 361 a 122 e vai ao Senado; LCI, LCA, CRI e CRA emitidos a partir de 2027 terão IR de 5% para pessoa física.",
+      "img": "congresso-20261210.jpg",
+      "img_url": "https://images.unsplash.com/photo-1625426078245-6911839409dd?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A Câmara dos Deputados aprovou na noite de quarta-feira (9) o texto-base do Projeto de Lei 6.155/2026, a parte do novo pacote fiscal que trata de arrecadação. Foram 361 votos a favor, 122 contra e duas abstenções, um dia depois de os deputados aprovarem a urgência. O texto agora vai ao Senado; se os senadores mudarem algo, ele volta para a Câmara antes da sanção.",
+        "Para os bancos, a Contribuição Social sobre o Lucro Líquido (CSLL) sobe de 20% para 25% a partir de abril de 2027. Também em abril começa a Cide-Digital, de 5% sobre a receita obtida no Brasil por grandes grupos de tecnologia com faturamento global de pelo menos 750 milhões de euros e receita de R$ 100 milhões ou mais no país com publicidade digital, redes sociais, marketplaces, lojas de aplicativos e exploração de dados.",
+        "A mudança que chega mais perto do investidor comum: os rendimentos de LCI, LCA, CRI e CRA, hoje isentos de Imposto de Renda para pessoa física, passam a ter retenção de 5%. Títulos emitidos e integralizados até 31 de dezembro de 2026 mantêm a isenção, mesmo se vendidos depois no mercado secundário. Na prática, a cobrança vale para as novas emissões.",
+        "O relator, Claudio Cajado (PP-BA), tirou do texto a ampliação do Imposto de Renda sobre a renda rural acima de R$ 600 mil e os deputados derrubaram a legalização e a taxação dos cigarros eletrônicos. O projeto também passou a trazer as regras do Imposto Seletivo, o chamado imposto do pecado, sobre bebidas alcoólicas e açucaradas, cigarros e veículos."
+      ],
+      "bolso": "Se você investe em LCI ou LCA, o que já está aplicado até 31/12 continua isento. Para aplicações novas a partir de 2027, compare a taxa líquida (já descontado o IR de 5%) com CDB e Tesouro Direto antes de escolher. Imposto maior sobre banco e plataforma digital costuma chegar ao cliente em tarifa, juros e assinatura: fique de olho nos reajustes do ano que vem. Isto não é recomendação de investimento.",
+      "fontes": [
+        {
+          "nome": "Revista Oeste – Câmara aprova novo pacote fiscal; texto vai ao Senado",
+          "url": "https://revistaoeste.com/politica/camara-aprova-novo-pacote-fiscal-de-lula-texto-vai-ao-senado/"
+        },
+        {
+          "nome": "ABC do ABC – Câmara aprova projeto que taxa big techs e bancos",
+          "url": "https://abcdoabc.com.br/camara-aporva-ajuste-fiscal-big-techs-bancos/"
+        },
+        {
+          "nome": "Revista Fórum – Entenda o ajuste fiscal aprovado na Câmara",
+          "url": "https://revistaforum.com.br/politica/entenda-ajuste-fiscal-taxacao-big-techs-bancos"
+        }
+      ]
+    },
+    {
+      "slug": "desoneracao-gasolina-etanol-ate-31-dezembro",
+      "editoria": "Seu bolso",
+      "titulo": "Imposto zerado na gasolina ganha mais 22 dias. Em janeiro, o motorista descobre o resto da história",
+      "linha_fina": "Decreto publicado na quarta (9), no dia em que a regra anterior vencia, mantém o desconto de R$ 0,89 por litro de gasolina A até 31 de dezembro.",
+      "img": "bomba-20261210.jpg",
+      "img_url": "https://images.unsplash.com/photo-1654334036171-e01e52b2ce8e?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O governo federal publicou na quarta-feira (9) o Decreto 13.200/2026, que estende até 31 de dezembro a desoneração dos tributos federais sobre a gasolina e o etanol. A regra anterior vencia justamente no dia 9.",
+        "Na gasolina continuam zerados PIS/Pasep, Cofins e Cide-Combustíveis, o que equivale a R$ 0,89 por litro de gasolina A: R$ 0,79 de PIS/Cofins e R$ 0,10 de Cide. No etanol hidratado, PIS e Cofins seguem zerados (R$ 0,19 por litro), e foi mantida a subvenção de R$ 0,428 por litro paga a produtores, para o etanol não perder competitividade.",
+        "O custo estimado da prorrogação é de R$ 1,844 bilhão. Segundo o governo, o choque internacional do petróleo perdeu força, mas encerrar o benefício de uma vez agora poderia pressionar o preço na bomba. Para depois de 31 de dezembro, ainda não há decisão anunciada."
+      ],
+      "bolso": "Desoneração não garante preço menor no posto: o valor final depende da Petrobras, da distribuição, da revenda e do ICMS. Compare preços pelo aplicativo do seu estado ou pela pesquisa semanal da ANP e, no carro flex, faça a conta dos 70%: se o etanol custar menos de 70% do preço da gasolina, costuma compensar.",
+      "fontes": [
+        {
+          "nome": "CNN Brasil – Governo prorroga desoneração da gasolina e etanol até 31 de dezembro",
+          "url": "https://www.cnnbrasil.com.br/economia/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-31-de-dezembro/"
+        },
+        {
+          "nome": "Minaspetro – Governo prorroga isenção de impostos sobre gasolina e etanol",
+          "url": "https://minaspetro.com.br/governo-prorroga-isencao-de-impostos-sobre-gasolina-e-etanol-ate-31-de-dezembro/"
+        },
+        {
+          "nome": "O Seringal – Prorrogação tem impacto de R$ 1,844 bilhão",
+          "url": "https://oseringal.com.br/geral/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-31-de-dezembro/"
+        }
+      ]
+    },
+    {
+      "slug": "bolsa-familia-dezembro-pagamento-dia-unico",
+      "editoria": "Seu bolso",
+      "titulo": "Bolsa Família de dezembro cai hoje para todo mundo, sem fila por final de NIS",
+      "linha_fina": "Caixa paga as 19,1 milhões de famílias num só dia; o benefício mínimo é de R$ 691 desde o reajuste de outubro.",
+      "img": "dinheiro-20261210.jpg",
+      "img_url": "https://images.unsplash.com/photo-1586974710160-55f48f417990?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A Caixa paga nesta quinta-feira (10) a parcela de dezembro do Bolsa Família. Diferente do calendário normal, que espalha os depósitos pelos últimos dez dias úteis do mês conforme o final do NIS, desta vez as 19,1 milhões de famílias recebem no mesmo dia. Em outubro e novembro, o pagamento já tinha sido concentrado em três dias por causa do El Niño.",
+        "Com o reajuste de outubro, o valor mínimo por família passou a R$ 691. Há adicionais de R$ 173 para famílias com crianças de até 6 anos, de R$ 58 para gestantes e filhos de 7 a 18 anos, e seis parcelas de R$ 58 para mães de bebês de até seis meses. Em novembro, a folha total foi de R$ 14,9 bilhões.",
+        "Famílias que aumentam a renda continuam recebendo metade do benefício pela regra de proteção, que hoje dura um ano para quem entrou a partir de junho de 2025 e dois anos para quem entrou antes."
+      ],
+      "bolso": "Confira o valor e a composição da parcela no aplicativo Caixa Tem antes de sacar. Desconfie de mensagens e links pedindo dados ou \"liberação\" do benefício: a Caixa não cobra taxa nem pede senha por WhatsApp. Se o dinheiro tiver destino certo (contas, mercado), pagar pelo Pix ou pelo cartão do Caixa Tem evita andar com dinheiro vivo.",
+      "fontes": [
+        {
+          "nome": "Agência Brasil – Caixa paga parcela do Bolsa Família de dezembro nesta quinta",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/caixa-paga-parcela-do-bolsa-familia-de-dezembro-nesta-quinta"
+        },
+        {
+          "nome": "BRA 1 – Caixa libera o Bolsa Família de dezembro para 19,1 milhões de famílias",
+          "url": "https://www.bra1.com.br/economia/id-742205/caixa_libera_o_bolsa_familia_de_dezembro_nesta_quinta_feira_para_19_1_milhoes_de_familias"
+        }
+      ]
+    },
+    {
+      "slug": "dolar-sobe-ibovespa-cai-apos-copom-fed",
+      "editoria": "Mercado",
+      "titulo": "O respiro do dólar durou um dia: depois do Copom e do Fed, moeda volta para perto de R$ 5,71",
+      "linha_fina": "Ibovespa cai quase 1% na manhã desta quinta, com juro mais alto nos EUA, cautela do BC e serviços fracos em outubro.",
+      "img": "grafico-20261210.jpg",
+      "img_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "Depois de cair 0,70% e fechar a R$ 5,684 na quarta-feira, o dólar abriu em alta nesta quinta (10) e era negociado perto de R$ 5,71 no começo da manhã. O Ibovespa, que na véspera tinha subido 0,23% e interrompido seis quedas seguidas, recuava cerca de 0,9% por volta das 10h, perto dos 166,5 mil pontos. Os números são do meio do pregão e ainda podem mudar.",
+        "O mercado digere a Super Quarta: o Federal Reserve subiu os juros americanos em 0,25 ponto, para a faixa de 4% a 4,25%, e indicou possíveis novas altas em 2027. Juro maior lá fora tende a atrair dinheiro para os títulos americanos e a tirar recursos de países emergentes como o Brasil.",
+        "Aqui, o Copom manteve a Selic em 13,75% sem dar pista de cortes e elevou de 3,5% para 3,6% sua projeção de inflação no horizonte relevante. Pesaram ainda a incerteza fiscal e o dado de serviços de outubro, que caiu 0,3%, abaixo do esperado."
+      ],
+      "bolso": "Oscilação diária do dólar não deve guiar decisão de compra. Se tem viagem ou compra em moeda estrangeira, divida a compra em partes para fazer preço médio e compare o VET (com IOF e taxas) entre casa de câmbio, conta global e cartão. Isto não é recomendação de investimento.",
+      "fontes": [
+        {
+          "nome": "IstoÉ – Dólar sobe a R$ 5,71 e Ibovespa cai após decisões de juros no Brasil e nos EUA",
+          "url": "https://istoe.com.br/dolar-sobe-ibovespa-cai-copom-fed-10-dezembro-2026"
+        }
+      ]
+    },
+    {
+      "slug": "ipca-novembro-sai-sexta-o-que-esperar",
+      "editoria": "Juros e inflação",
+      "titulo": "Amanhã o IBGE diz quanto a vida encareceu em novembro. A prévia já deu o spoiler",
+      "linha_fina": "IPCA de novembro sai na sexta (11); o IPCA-15 subiu 0,22% e deixou a inflação de 12 meses em 4,64%, acima do teto da meta.",
+      "img": "feira-20261210.jpg",
+      "img_url": "https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O IBGE divulga nesta sexta-feira (11) o IPCA de novembro, a inflação oficial do país. A prévia, o IPCA-15, subiu 0,22% no mês, abaixo dos 0,32% de outubro e da projeção de 0,34% do mercado. No ano, a prévia acumula 4,38% e, em 12 meses, 4,64%, acima do teto da meta, de 4,5%.",
+        "Na prévia, os alimentos foram a principal pressão de alta. Do outro lado, o grupo Transportes caiu 0,71%, puxado pelas passagens aéreas (-9,57%) e pelos combustíveis, e a conta de luz recuou 0,85% com a bandeira verde.",
+        "O número de amanhã é o último dado de inflação antes do recesso e ajuda a medir se o Banco Central terá espaço para voltar a cortar a Selic no começo de 2027. No Focus, o mercado projeta IPCA de 5,18% para 2026."
+      ],
+      "bolso": "Inflação acima do reajuste do seu salário é perda de poder de compra. Use o resultado de amanhã como régua: compare com o reajuste de aluguel (IGP-M ou IPCA, conforme o contrato), com o rendimento da sua reserva e com o aumento das contas fixas. Se a reserva rende menos que a inflação, ela está encolhendo.",
+      "fontes": [
+        {
+          "nome": "InfoMoney – IPCA-15 sobe 0,22% em novembro, abaixo do esperado",
+          "url": "https://www.infomoney.com.br/?p=3594767"
+        },
+        {
+          "nome": "Folha PE – Alimentos e bebidas têm maior pressão de alta no IPCA-15",
+          "url": "https://www.folhape.com.br/economia/alimentos-e-bebidas-tem-maior-pressao-de-alta-no-ipca-15/526405/"
+        },
+        {
+          "nome": "ES Hoje – Inflação desacelera a 0,22% em novembro; IPCA sai em 11 de dezembro",
+          "url": "https://eshoje.com.br/?p=911544"
+        }
+      ]
+    }
+  ]
+}
