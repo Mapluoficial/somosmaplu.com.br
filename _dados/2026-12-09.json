@@ -1,0 +1,210 @@
+{
+  "data": "2026-12-09",
+  "resumo": [
+    "Copom mantém a Selic em 13,75% pela segunda vez seguida, por unanimidade, e não sinaliza cortes.",
+    "Pacote fiscal de cerca de R$ 100 bilhões ganha urgência na Câmara: CSLL dos bancos vai a 25% e big techs pagam 5%.",
+    "Comissão do Senado aprova CBS de 10,5% para 2027, o imposto que substitui PIS, Cofins e IPI.",
+    "Fed sobe os juros nos EUA para 4% a 4,25%; aqui, o dólar cai e fecha a R$ 5,68.",
+    "Segunda parcela do 13º sai até dia 18, já com descontos de INSS e IR."
+  ],
+  "indicadores": [
+    {
+      "nome": "Selic",
+      "valor": "13,75%",
+      "obs": "ao ano"
+    },
+    {
+      "nome": "IPCA 2026",
+      "valor": "5,18%",
+      "obs": "projeção Focus de 07/12"
+    },
+    {
+      "nome": "Ibovespa",
+      "valor": "168.112",
+      "obs": "fechamento de 09/12 (+0,23%)"
+    },
+    {
+      "nome": "Dólar",
+      "valor": "R$ 5,68",
+      "obs": "fechamento de 09/12"
+    }
+  ],
+  "materias": [
+    {
+      "slug": "copom-mantem-selic-1375-dezembro",
+      "editoria": "Juros e inflação",
+      "destaque": true,
+      "titulo": "Selic parada em 13,75%: o juro real de 9 pontos continua morando no seu cartão",
+      "linha_fina": "Copom mantém a taxa pela segunda vez seguida, por unanimidade, e não dá pista de quando volta a cortar.",
+      "img": "predio-20261209.jpg",
+      "img_url": "https://images.unsplash.com/photo-1554469384-e58fac16e23a?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Comitê de Política Monetária (Copom) do Banco Central manteve nesta quarta-feira (9) a taxa Selic em 13,75% ao ano, na última reunião de 2026. Foi a segunda manutenção seguida, por decisão unânime, como o mercado esperava.",
+        "No comunicado, o BC classificou os juros como \"substancialmente contracionistas\" e pediu \"serenidade e cautela\", sem indicar os próximos passos. Entre as pressões citadas estão a guerra no Oriente Médio, o início do El Niño, a volatilidade recente do dólar e a alta de juros nos Estados Unidos.",
+        "A inflação acumulada em 12 meses está em 4,64%, acima do teto da meta, de 4,5%. No Boletim Focus, o mercado projeta IPCA de 5,18% para 2026. Na conta simples, a Selic fica cerca de 9 pontos acima da inflação dos últimos 12 meses.",
+        "A Selic ficou em 15% de junho de 2025 a março de 2026 e foi cortada cinco vezes entre abril e setembro. O IPCA de novembro será divulgado pelo IBGE nesta sexta-feira (11)."
+      ],
+      "bolso": "Com a Selic parada, o crédito não fica mais barato tão cedo. Priorize quitar as dívidas mais caras (rotativo do cartão e cheque especial) e, se for financiar algo, compare o Custo Efetivo Total (CET) entre pelo menos três instituições. Se tem reserva, compare rentabilidade, prazo e cobertura do FGC antes de aplicar. Isto não é recomendação de investimento.",
+      "fontes": [
+        {
+          "nome": "Agência Brasil – Copom mantém juros básicos em 13,75% ao ano",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida"
+        },
+        {
+          "nome": "Bora Investir (B3) – Focus: mercado eleva previsão da inflação para 5,18%",
+          "url": "https://borainvestir.b3.com.br/noticias/focus-mercado-eleva-previsao-da-inflacao-para-518-em-2026/"
+        }
+      ]
+    },
+    {
+      "slug": "pacote-fiscal-urgencia-csll-bancos-big-techs",
+      "editoria": "Impostos",
+      "titulo": "Pacote fiscal de R$ 100 bi ganha pista expressa no Congresso. Imposto novo nunca pega engarrafamento",
+      "linha_fina": "Câmara aprova urgência por 318 a 153; projeto sobe a CSLL dos bancos para 25% e cria cobrança de 5% sobre big techs.",
+      "img": "papelada-20261209.jpg",
+      "img_url": "https://images.unsplash.com/photo-1771758249853-415175dc29b9?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A Câmara dos Deputados aprovou na terça-feira (8), por 318 votos a 153, a urgência do PL 6.155/2026, parte do novo pacote fiscal do governo. Com isso, o texto pode ir direto ao plenário, sem passar pelas comissões. A meta do governo é aprovar todo o pacote ainda nesta semana.",
+        "O projeto eleva a CSLL dos bancos de 20% para 25%, cria uma Cide de 5% sobre a receita de grandes empresas de tecnologia no Brasil e inclui a renda rural no cálculo do imposto mínimo de quem ganha mais de R$ 600 mil por ano.",
+        "A outra parte é uma PEC, que prevê corte de 30% nas emendas parlamentares, nos fundos partidário e eleitoral e no custeio administrativo (com saúde e educação preservadas), redução de 20% nos benefícios tributários e limite mais apertado para o crescimento das despesas se a dívida subir. O impacto total estimado é de cerca de R$ 100 bilhões em 2027.",
+        "Na terça, o mercado reagiu com cautela: o dólar subiu 0,53%, a R$ 5,72, e o Ibovespa caiu 0,68%, com dúvidas sobre a aplicação das medidas e a resistência no Congresso."
+      ],
+      "bolso": "Imposto maior sobre bancos e plataformas digitais costuma ser repassado ao cliente em tarifas, juros e preço de serviço. Revise as tarifas do seu pacote bancário (todo banco é obrigado a oferecer os serviços essenciais sem cobrança) e acompanhe reajustes de assinaturas digitais em 2027.",
+      "fontes": [
+        {
+          "nome": "CNN Brasil – Congresso deve avançar hoje com novo pacote de ajuste fiscal",
+          "url": "https://www.cnnbrasil.com.br/politica/congresso-deve-avancar-hoje-com-novo-pacote-de-ajuste-fiscal-do-governo/"
+        },
+        {
+          "nome": "O Tempo – Câmara aprova urgência de projeto do pacote fiscal",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/8/camara-aprova-urgencia-de-projeto-do-pacote-fiscal-do-governo"
+        },
+        {
+          "nome": "Agência Brasil – Dólar sobe a R$ 5,72 com reação a pacote fiscal",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal"
+        }
+      ]
+    },
+    {
+      "slug": "cbs-105-aprovada-cae-senado",
+      "editoria": "Impostos",
+      "titulo": "Imposto novo, alíquota de 10,5% e a promessa de sempre: a carga não vai subir",
+      "linha_fina": "Comissão do Senado aprova a alíquota de referência da CBS para 2027, tributo que substitui PIS, Cofins e IPI.",
+      "img": "calculadora-20261209.jpg",
+      "img_url": "https://images.unsplash.com/photo-1611125832047-1d7ad1e8e48f?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A Comissão de Assuntos Econômicos (CAE) do Senado aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS) em 2027. O texto ainda precisa passar pelo plenário.",
+        "A CBS é o tributo federal da reforma tributária que substitui PIS, Cofins e IPI. O número saiu de um acordo entre o relator, senador Eduardo Braga (MDB-AM), a Fazenda e a Receita. O TCU havia calculado 11,3% como a alíquota necessária para manter a carga atual, e esse número vale se a resolução não for aprovada no prazo.",
+        "Segundo a Agência Senado, com isenções e reduções, a alíquota efetiva média sobre a cesta de consumo das famílias fica em 7,1%. Itens da cesta básica têm CBS zero, e produtos de cultura e arte têm redução de 60%. O IBS, que substituirá ICMS e ISS, começa em 2027 com cobrança de teste de 0,1%.",
+        "O Orçamento de 2027 estima arrecadação de R$ 636,8 bilhões com a CBS."
+      ],
+      "bolso": "Em 2027, as notas fiscais vão destacar a CBS e o IBS. Guarde notas de compras importantes de dezembro e compare com os preços de janeiro: se algo subir \"por causa da reforma\", peça explicação. Quem é MEI ou tem pequena empresa deve conversar agora com o contador sobre como fica o Simples na transição.",
+      "fontes": [
+        {
+          "nome": "Agência Senado – Comissão aprova CBS de 10,5% para 2027",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027"
+        },
+        {
+          "nome": "Gazeta do Povo – Governo e Senado fecham acordo para fixar CBS em 10,5%",
+          "url": "https://www.gazetadopovo.com.br/republica/governo-senado-fecham-acordo-fixar-cbs-10-5/"
+        }
+      ]
+    },
+    {
+      "slug": "fed-sobe-juros-dolar-568",
+      "editoria": "Mercado",
+      "titulo": "Fed sobe juros nos EUA, e o dólar resolveu dar um respiro: fechou a R$ 5,68",
+      "linha_fina": "Banco central americano eleva a taxa para a faixa de 4% a 4,25%; aqui, o Ibovespa teve a primeira alta de dezembro.",
+      "img": "grafico-20261209.jpg",
+      "img_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Federal Reserve, banco central dos Estados Unidos, elevou nesta quarta-feira (9) os juros em 0,25 ponto percentual, para a faixa de 4% a 4,25% ao ano. Na reunião anterior, em outubro, a taxa havia sido mantida.",
+        "A inflação americana segue mais de 1 ponto acima da meta de 2%, com pressão de tarifas e do petróleo caro. A alta veio apesar da pressão pública do presidente Donald Trump por cortes de juros.",
+        "No Brasil, o dólar comercial caiu 0,70% e fechou a R$ 5,6843, depois de subir na terça com a reação ao pacote fiscal. O Ibovespa subiu 0,23%, aos 168.112 pontos, primeira alta do mês. O petróleo Brent recuou 1,16%, a US$ 89,70 o barril.",
+        "Juros mais altos nos EUA tendem a atrair dinheiro para lá e pressionar moedas emergentes, como o real. A alta do Fed está entre os riscos citados pelo Copom no comunicado desta quarta."
+      ],
+      "bolso": "Vai viajar ou comprar algo em dólar? Não tente acertar o dia perfeito: compre a moeda aos poucos para fazer um preço médio e compare o VET (Valor Efetivo Total, com taxas e IOF) entre casas de câmbio, contas globais e cartão antes de fechar.",
+      "fontes": [
+        {
+          "nome": "InfoMoney – Fed eleva juros",
+          "url": "https://www.infomoney.com.br/economia/federal-reserve-decisao-juros-eua-dezembro-2026/"
+        },
+        {
+          "nome": "BM&C News – Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
+          "url": "https://bmcnews.com.br/economia/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom/"
+        }
+      ]
+    },
+    {
+      "slug": "segunda-parcela-13-salario-18-dezembro",
+      "editoria": "Seu bolso",
+      "titulo": "Segunda parcela do 13º chega até dia 18, já com o INSS e o IR que ficaram para o final",
+      "linha_fina": "Prazo foi antecipado porque o dia 20 cai num domingo; benefício deve injetar R$ 339 bilhões na economia.",
+      "img": "cofrinho-20261209.jpg",
+      "img_url": "https://images.unsplash.com/photo-1768839721719-c5ed97c1fd58?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A segunda parcela do 13º salário deve ser paga até sexta-feira, 18 de dezembro. O prazo legal é o dia 20, mas, como a data cai num domingo, o pagamento precisa ser antecipado.",
+        "É nesta parcela que entram os descontos de INSS e Imposto de Renda, calculados sobre o valor total do 13º. Por isso ela costuma ser menor que a primeira, paga sem descontos até 30 de novembro.",
+        "Segundo o Dieese, o 13º deve injetar R$ 339,2 bilhões na economia em 2026, cerca de 2,9% do PIB, pagos a 99,7 milhões de trabalhadores, aposentados e servidores. O valor médio é de R$ 3.720 por pessoa."
+      ],
+      "bolso": "Confira o holerite: o desconto de INSS e IR é calculado sobre o 13º inteiro, então a segunda parcela vem menor. Se tem dívida com juro alto (cartão, cheque especial), use o dinheiro para quitar ou renegociar primeiro. Separe também uma parte para IPVA, IPTU e material escolar, que chegam em janeiro e fevereiro.",
+      "fontes": [
+        {
+          "nome": "ICL Notícias – Pagamento do 13º injeta R$ 339 bilhões na economia (Dieese)",
+          "url": "https://iclnoticias.com.br/economia/pagamento-do-13-salario-injeta-339-bi/"
+        },
+        {
+          "nome": "O Tempo – Vencimento do 13º salário: saiba quando cai a próxima parcela",
+          "url": "https://www.otempo.com.br/economia/2026/11/30/vencimento-do-13-salario-saiba-quando-cai-a-proxima-parcela"
+        }
+      ]
+    },
+    {
+      "slug": "salario-minimo-2027-previsao-1741",
+      "editoria": "Seu bolso",
+      "titulo": "Salário mínimo deve ir a R$ 1.741 em 2027. Tem ganho real, mas o arcabouço segura a rédea",
+      "linha_fina": "Valor previsto no Orçamento ainda depende do INPC de novembro; aposentadorias e BPC de um piso acompanham.",
+      "img": "moedas-20261209.jpg",
+      "img_url": "https://images.unsplash.com/photo-1602377569011-e31152bc3a69?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A proposta de Orçamento de 2027 prevê salário mínimo de R$ 1.741, contra R$ 1.621 em 2026, uma alta de R$ 120, ou cerca de 7,4%. O número ainda é projeção: o valor oficial sai por decreto, depois que o IBGE divulgar o INPC de novembro.",
+        "A regra soma a inflação medida pelo INPC ao crescimento do PIB de dois anos antes, mas o ganho real fica limitado a 2,5% pelo arcabouço fiscal. Na conta do governo, o INPC usado foi de 4,93% e o ganho real, de 2,3%.",
+        "O piso é referência para aposentadorias e pensões de um salário mínimo, BPC, seguro-desemprego, abono salarial e contribuição do MEI. Benefícios do INSS acima do piso são corrigidos só pelo INPC, sem ganho real."
+      ],
+      "bolso": "Se você é MEI, a contribuição mensal (DAS) sobe junto com o mínimo em janeiro: ajuste o orçamento. Se recebe aposentadoria acima do piso, conte com reajuste só pela inflação, não com o mesmo percentual do mínimo.",
+      "fontes": [
+        {
+          "nome": "IstoÉ Dinheiro – Salário mínimo 2027: previsão é de R$ 1.741",
+          "url": "https://istoedinheiro.com.br/salario-minimo-2027-previsao-1741-calculo-inss-bpc"
+        }
+      ]
+    },
+    {
+      "slug": "bandeira-verde-conta-luz-dezembro",
+      "editoria": "Consumo",
+      "titulo": "Conta de luz sem taxa extra em dezembro. Pelo menos um boleto não trouxe presente de Natal",
+      "linha_fina": "Aneel mantém a bandeira verde pelo terceiro mês seguido, com reservatórios das hidrelétricas cheios.",
+      "img": "torres-20261209.jpg",
+      "img_url": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A Aneel manteve a bandeira tarifária verde em dezembro, o que significa que não haverá cobrança extra nas contas de luz dos consumidores ligados ao Sistema Interligado Nacional. A bandeira verde está em vigor desde outubro.",
+        "Segundo a agência, as chuvas recompuseram os reservatórios das hidrelétricas, que geram energia mais barata, e reduziram a necessidade de acionar usinas térmicas, de custo maior.",
+        "A bandeira é definida mês a mês, conforme as condições de geração. A de janeiro de 2027 ainda não foi anunciada."
+      ],
+      "bolso": "Bandeira verde não é desconto: o consumo de fim de ano (ar-condicionado, luzes de Natal, geladeira cheia) continua pesando. Prefira luzes de LED e desligue as decorações de madrugada. Se a família está no CadÚnico, verifique se tem direito à Tarifa Social de Energia Elétrica.",
+      "fontes": [
+        {
+          "nome": "SBT News – Aneel mantém bandeira verde na conta de luz em dezembro",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/aneel-mantem-bandeira-verde-na-conta-de-luz-em-dezembro"
+        }
+      ]
+    }
+  ]
+}
