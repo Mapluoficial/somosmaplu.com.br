@@ -1,0 +1,156 @@
+{
+  "data": "2026-12-19",
+  "resumo": [
+    "Banco Central prevê inflação acima do teto da meta durante todo o ano de 2027 e corta pela metade o PIB do ano que vem.",
+    "Congresso aprova Orçamento de 2027 com R$ 57,4 bilhões em emendas, ou R$ 68,7 bilhões na conta mais larga.",
+    "Lei que cobra IR de 5% sobre novas LCI e LCA foi sancionada sem vetos; quem aplicar até 31/12 segue isento.",
+    "Salário mínimo de 2027 será de R$ 1.743, confirma o Planejamento; falta o decreto.",
+    "Imposto zerado na gasolina vence em 31/12, e ninguém disse ainda o que vem em janeiro."
+  ],
+  "indicadores": [
+    {"nome": "Selic", "valor": "13,75%", "obs": "ao ano"},
+    {"nome": "IPCA 2026", "valor": "5,20%", "obs": "projeção Focus de 14/12"},
+    {"nome": "Ibovespa", "valor": "165.061", "obs": "fechamento de 18/12 (+0,02%)"},
+    {"nome": "Dólar", "valor": "R$ 5,66", "obs": "fechamento de 18/12"}
+  ],
+  "materias": [
+    {
+      "slug": "bc-inflacao-acima-do-teto-ate-2028-pib-2027",
+      "editoria": "Juros e inflação",
+      "destaque": true,
+      "titulo": "O próprio Banco Central admite: inflação fora da meta o ano inteiro de 2027, e economia andando de lado",
+      "linha_fina": "Relatório do BC eleva o IPCA de 2026 para 5,5%, prevê 5,1% em 2027 e corta o PIB do ano que vem de 1,4% para 0,7%",
+      "img": "calculadora-20261219.jpg",
+      "img_url": "https://images.unsplash.com/photo-1625225233840-695456021cde?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Banco Central divulgou na quinta-feira (17) o Relatório de Política Monetária de dezembro. A projeção para a inflação de 2026 subiu para 5,5%, e a de 2027 ficou em 5,1%. As duas estão acima do teto de 4,5% da meta, e o BC só vê o índice voltando ao intervalo no primeiro trimestre de 2028.",
+        "O crescimento também foi revisto para baixo. O PIB de 2026 passou de 1,8% para 1,7%, depois de uma queda de 0,4% no terceiro trimestre. Para 2027, a projeção caiu pela metade, de 1,4% para 0,7%. O consumo das famílias deve crescer só 0,7% e o investimento, 0,5%.",
+        "O crédito também deve desacelerar: o BC agora espera expansão de 7,5% em 2026 e de 7,1% em 2027. A Selic está em 13,75% ao ano, mantida pela segunda reunião seguida.",
+        "Resumo da ópera: preço subindo mais que o combinado, juro alto por mais tempo e menos crescimento. É o pior dos dois mundos para quem vive de salário."
+      ],
+      "bolso": "Com inflação alta e economia fraca, 2027 pede cautela: monte ou reforce a reserva de emergência antes de assumir parcelas longas e evite trocar dívida barata por cara. Renegociar o que tem juros altos agora, enquanto há renda extra de fim de ano, tende a pesar menos.",
+      "fontes": [
+        {"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027"},
+        {"nome": "SBT News", "url": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-inflacao-acima-teto-meta-2028"}
+      ]
+    },
+    {
+      "slug": "orcamento-2027-aprovado-emendas-recorde",
+      "editoria": "Contas públicas",
+      "titulo": "Orçamento de 2027 aprovado: emenda recorde, auxílio-moradia liberado e o corte ficou para depois",
+      "linha_fina": "Congresso reserva R$ 57,4 bilhões para emendas, ou R$ 68,7 bilhões contando o que o relator pôs nos ministérios. O texto vai à sanção",
+      "img": "brasilia-20261219.jpg",
+      "img_url": "https://images.unsplash.com/photo-1625426078245-6911839409dd?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Congresso aprovou na noite de quinta-feira (17) o Orçamento de 2027, com despesas totais de R$ 7,5 trilhões, das quais R$ 2,2 trilhões são para refinanciar a dívida pública. A meta é um superávit primário de R$ 73,2 bilhões, cerca de 0,5% do PIB.",
+        "As emendas parlamentares somam R$ 57,4 bilhões. O relator, senador Eduardo Braga (MDB-AM), acrescentou mais R$ 11,3 bilhões em ações de ministérios, o que leva a conta a R$ 68,7 bilhões, o maior valor desde 2014, segundo O Tempo e Gazeta do Povo. Em 2026 foram R$ 61 bilhões.",
+        "A LDO aprovada no mesmo dia permite corrigir pela inflação o auxílio-moradia dos parlamentares, que hoje é de R$ 4.253 por mês na Câmara, e garante o pagamento de emendas de 129 deputados e senadores que não se reelegeram. O corte de 10% nas emendas previsto no ajuste fiscal, de cerca de R$ 5,7 bilhões, ficou para ser feito por bloqueio ao longo do ano.",
+        "Para a saúde, estão previstos R$ 283 bilhões; para a educação, R$ 214 bilhões. Na semana em que o investidor ganhou imposto novo, a fatia do Parlamento cresceu cerca de 29% em relação a 2026."
+      ],
+      "bolso": "O Orçamento define o salário mínimo, os benefícios e o espaço para programas como o Desenrola 3.0, que tem R$ 5 bilhões previstos. Se você depende de algum programa federal, acompanhe as regras pelos canais oficiais do governo e desconfie de quem promete inscrição mediante pagamento.",
+      "fontes": [
+        {"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes"},
+        {"nome": "O Tempo", "url": "https://www.otempo.com.br/politica/congresso/2026/12/17/congresso-aprova-orcamento-de-2027-com-r-68-7-bilhoes-em-emendas-maior-valor-desde-2014"}
+      ]
+    },
+    {
+      "slug": "lei-15588-sancionada-ir-lci-lca-2027",
+      "editoria": "Impostos",
+      "titulo": "Sancionado sem um único veto: LCI e LCA pagam IR a partir de 2027. Quem aplicar até 31/12 escapa",
+      "linha_fina": "Lei 15.588 também sobe a CSLL dos bancos para 25% e cria a Cide-Digital de 5% sobre big techs, as duas a partir de abril",
+      "img": "cofrinho-20261219.jpg",
+      "img_url": "https://images.unsplash.com/photo-1622219999459-ab5b14e5f45a?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A Lei 15.588/2026, parte do pacote de ajuste fiscal do governo, foi sancionada sem vetos e publicada no Diário Oficial em 16 de dezembro, com assinatura do vice-presidente Geraldo Alckmin no exercício da Presidência.",
+        "Para a pessoa física, passa a valer IR de 5% sobre os rendimentos de LCI, LCA, CRI, CRA e LIG. Os títulos emitidos e integralizados até 31 de dezembro de 2026 continuam isentos, mesmo se negociados depois. Os rendimentos de FII e Fiagro com esses papéis também perdem a isenção.",
+        "Para as empresas, a CSLL dos bancos sobe de 20% para 25% a partir de abril de 2027, quando também começa a Cide-Digital, de 5% sobre a receita bruta de grandes plataformas com faturamento global de pelo menos 750 milhões de euros e ao menos R$ 100 milhões no Brasil.",
+        "O ajuste fiscal prometido chegou, mas pelo lado de sempre: o da arrecadação. E imposto sobre banco tem o hábito de reaparecer na taxa de juros do cliente."
+      ],
+      "bolso": "Restam poucos dias úteis para aplicar em LCI e LCA com isenção garantida até o vencimento. Antes de correr, compare a taxa líquida com CDB e Tesouro, veja o prazo de carência e confirme que o título é emitido e pago ainda em 2026; isto não é recomendação de investimento.",
+      "fontes": [
+        {"nome": "Conjur", "url": "https://conjur.com.br/2026-dez-16/governo-sanciona-taxacao-de-big-techs-e-aumento-da-csll-para-bancos/"}
+      ]
+    },
+    {
+      "slug": "salario-minimo-2027-1743-confirmado",
+      "editoria": "Seu bolso",
+      "titulo": "Salário mínimo vai a R$ 1.743 em janeiro: R$ 122 a mais, antes de a inflação passar o rodo",
+      "linha_fina": "Planejamento confirma o valor depois do INPC de novembro. Falta só o decreto, que costuma sair nos últimos dias do ano",
+      "img": "carteira-20261219.jpg",
+      "img_url": "https://images.unsplash.com/photo-1560472355-536de3962603?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Ministério do Planejamento e Orçamento confirmou na sexta-feira (18) que o salário mínimo de 2027 será de R$ 1.743, ante R$ 1.621 hoje. O aumento é de R$ 122, cerca de 7,5%. O valor ainda precisa ser oficializado por decreto presidencial.",
+        "A conta segue a regra em vigor: soma o INPC de 12 meses até novembro, de 4,89%, ao crescimento do PIB de dois anos antes, revisado pelo IBGE para 2,5% em 2025, que é o teto de ganho real permitido. O cálculo exato dá R$ 1.742,77, arredondado para R$ 1.743. O projeto de Orçamento previa R$ 1.741.",
+        "O novo piso vale a partir de 1º de janeiro e serve de referência para aposentadorias e pensões de um salário mínimo, para o BPC e para outros benefícios.",
+        "É ganho real, sim. Mas com o Banco Central projetando inflação de 5,1% em 2027, uma parte desse aumento já tem destino certo: o caixa do supermercado."
+      ],
+      "bolso": "O novo valor só aparece no contracheque de janeiro, pago em fevereiro para a maioria dos trabalhadores. Aposentados que recebem o mínimo têm o reajuste a partir dos pagamentos de janeiro, que começam em 25/01. Não comprometa o aumento antes de ele cair na conta.",
+      "fontes": [
+        {"nome": "GB News", "url": "https://www.gbnews.com.br/single-post/sal%C3%A1rio-m%C3%ADnimo-ser%C3%A1-de-r-1-743-em-2027"},
+        {"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes"}
+      ]
+    },
+    {
+      "slug": "inss-dezembro-calendario-natal-janeiro",
+      "editoria": "Seu bolso",
+      "titulo": "INSS de dezembro: só os finais 1 e 2 recebem antes do Natal. O resto fica para o ano novo",
+      "linha_fina": "Pagamentos começam em 22/12 e vão até 8/1. Quem ganha acima do mínimo recebe todo em janeiro",
+      "img": "moedas-20261219.jpg",
+      "img_url": "https://images.unsplash.com/photo-1656049471454-ff3c59812741?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O INSS paga os benefícios referentes a dezembro entre 22 de dezembro e 8 de janeiro de 2027. Para quem ganha até um salário mínimo, incluindo o BPC, os finais 1 e 2 recebem em 22 e 23 de dezembro. Os finais 3, 4 e 5 recebem em 28, 29 e 30 de dezembro, e os finais 6 a 0, de 4 a 8 de janeiro.",
+        "Não há depósitos em 24 e 25 de dezembro. Quem recebe acima do mínimo tem todo o pagamento em janeiro, de 4 a 8, dois finais por dia.",
+        "Os valores de dezembro ainda seguem as regras de 2026: piso de R$ 1.621 e teto de R$ 8.475,55, mesmo para quem recebe em janeiro. O reajuste vale a partir da competência de janeiro, com pagamentos a partir de 25 de janeiro.",
+        "O final que conta é o último número do benefício antes do traço, sem considerar o dígito verificador."
+      ],
+      "bolso": "Confira a data no aplicativo ou site Meu INSS, em \"Extrato de pagamento de benefício\", ou pela Central 135. O INSS não cobra taxa nem pede Pix para liberar benefício: desconfie de mensagens desse tipo, comuns no fim de ano.",
+      "fontes": [
+        {"nome": "Seu Crédito Digital", "url": "https://seucreditodigital.com.br/inss-dezembro-2026-pagamentos-antes-natal"}
+      ]
+    },
+    {
+      "slug": "dolar-cai-semana-566-ibovespa-estavel",
+      "editoria": "Mercado",
+      "titulo": "Dólar dá uma trégua de 1,6% na semana e fecha a R$ 5,66. A Bolsa fica onde estava, perto do fundo do poço",
+      "linha_fina": "Ibovespa termina a semana praticamente no zero a zero; o petróleo volta a passar de US$ 90",
+      "img": "grafico-20261219.jpg",
+      "img_url": "https://images.unsplash.com/photo-1689732888407-310424e3a372?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O dólar fechou a sexta-feira (18) em queda de 0,31%, a R$ 5,659. Na semana, a moeda recuou 1,58% frente ao real, depois de ter chegado a R$ 5,77 na segunda. No ano, ainda acumula alta de cerca de 3%.",
+        "O Ibovespa subiu 0,02% no dia, aos 165.061 pontos, sustentado pelas ações da Petrobras, e terminou a semana com leve queda de 0,07%. Na segunda-feira, o índice tinha marcado o menor fechamento desde janeiro.",
+        "O petróleo Brent voltou a passar de US$ 90 o barril e subiu mais de 6% na semana, com novos ataques a navios comerciais no Golfo Pérsico e no Mar Negro. No Japão, o banco central elevou os juros para 1,5%.",
+        "O respiro no câmbio ajuda, mas petróleo em alta é a notícia que ninguém queria ouvir justo na semana em que a gasolina perde o imposto zerado."
+      ],
+      "bolso": "Para quem tem compras ou viagem em dólar, momentos de queda são uma boa hora para comprar uma parte da moeda, sem tentar acertar o fundo. Na Bolsa, oscilação de fim de ano não é motivo para decisões no susto; nada aqui é recomendação de investimento.",
+      "fontes": [
+        {"nome": "Imirante (com Agência Brasil)", "url": "https://imirante.com/noticias/brasil/2026/12/18/dolar-cai-031-fecha-semana-cotado-r-565"}
+      ]
+    },
+    {
+      "slug": "desoneracao-gasolina-vence-31-dezembro",
+      "editoria": "Consumo",
+      "titulo": "Faltam 12 dias para o imposto zerado da gasolina acabar. O plano para janeiro? Ninguém contou",
+      "linha_fina": "Decreto mantém PIS, Cofins e Cide zerados só até 31/12, o equivalente a R$ 0,89 por litro na refinaria",
+      "img": "bomba-20261219.jpg",
+      "img_url": "https://images.unsplash.com/photo-1635627026254-b652e62d1d07?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O decreto publicado em 10 de dezembro mantém zerados até 31 de dezembro o PIS/Pasep, a Cofins e a Cide sobre a gasolina. Segundo o Ministério da Fazenda, isso equivale a R$ 0,89 por litro da gasolina A, vendida pelas refinarias: R$ 0,79 de PIS/Cofins e R$ 0,10 de Cide.",
+        "No etanol hidratado, PIS e Cofins zerados representam R$ 0,19 por litro, e a subvenção de R$ 0,428 por litro aos produtores também segue até o fim do ano. O custo desta etapa é de R$ 2,44 bilhões, que o governo diz compensar com receitas extras do petróleo.",
+        "O decreto não diz o que acontece a partir de 1º de janeiro. Se os tributos voltarem de uma vez, parte desse valor tende a chegar à bomba, onde a gasolina custa em média R$ 6,46, segundo a ANP.",
+        "E o momento não ajuda: o petróleo voltou a subir nesta semana. Desoneração prorrogada a conta-gotas não é política de preço, é suspense."
+      ],
+      "bolso": "Se for viajar nas festas, abasteça antes da virada e compare preços em aplicativos. Para quem tem carro flex, faça a conta: o etanol costuma valer a pena quando custa até cerca de 70% do preço da gasolina.",
+      "fontes": [
+        {"nome": "Acorda Cidade (com Agência Brasil)", "url": "https://www.acordacidade.com.br/economia/governo-prorroga-ate-31-de-dezembro-de-2026-desoneracao-de-impostos-sobre-gasolina-e-etanol/"},
+        {"nome": "O Povo (com Agência Estado)", "url": "https://www.opovo.com.br/noticias/economia/2026/12/11/precos-de-gasolina-e-diesel-s-10-caem-na-2-semana-de-dezembro-diz-anp-glp-sobe.html"}
+      ]
+    }
+  ]
+}
