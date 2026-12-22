@@ -1,0 +1,213 @@
+{
+  "data": "2026-12-21",
+  "resumo": [
+    "STF homologa acordo e empurra a cobrança da CBS e do IBS de janeiro para 1º de março; PIS e Cofins seguem valendo até lá.",
+    "Focus passa a ver Selic de 12,75% no fim de 2027, mas sobe a inflação esperada do ano que vem para 5,38%.",
+    "Arrecadação federal bate recorde para novembro: R$ 253,9 bilhões, alta real de 6,8%.",
+    "Etanol sobe em 10 estados e no DF e chega a R$ 4,38 na média nacional; vale mais que a gasolina em 8 estados e no DF.",
+    "Recuperações judiciais e falências somam 15,3 mil empresas em 2026, com mais de R$ 250 bilhões em dívidas."
+  ],
+  "indicadores": [
+    {
+      "nome": "Selic",
+      "valor": "13,75%",
+      "obs": "ao ano"
+    },
+    {
+      "nome": "IPCA 2026",
+      "valor": "5,20%",
+      "obs": "projeção Focus de 21/12"
+    },
+    {
+      "nome": "Ibovespa",
+      "valor": "167.388",
+      "obs": "fechamento de 21/12 (+1,41%)"
+    },
+    {
+      "nome": "Dólar",
+      "valor": "R$ 5,66",
+      "obs": "fechamento de 21/12"
+    }
+  ],
+  "materias": [
+    {
+      "slug": "cbs-ibs-adiados-para-marco",
+      "editoria": "Impostos",
+      "destaque": true,
+      "titulo": "Nem o imposto novo ficou pronto a tempo: STF adia CBS e IBS para março",
+      "linha_fina": "Toffoli homologa acordo entre governo e confederações empresariais; PIS, Cofins, IPI, ICMS e ISS seguem como estão em janeiro e fevereiro",
+      "img": "maquininha-20261221.jpg",
+      "img_url": "https://images.unsplash.com/photo-1634733988138-bf2c3a2a13fa?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O ministro Dias Toffoli, do Supremo Tribunal Federal, homologou nesta segunda-feira (21) um acordo entre a União, o Comitê Gestor do IBS e as confederações da indústria, do comércio, do agro e do transporte que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo, o chamado imposto do pecado.",
+        "Nos dois primeiros meses do ano continuam valendo as regras atuais de PIS/Pasep, Cofins, IPI, IOF sobre seguros, ICMS e ISS. A decisão tem efeito imediato, mas ainda precisa ser referendada pelo plenário do STF. Toffoli classificou o adiamento como excepcional, único e improrrogável.",
+        "A virada aconteceu em poucos dias: o plenário havia mantido o calendário original na sexta (18), e no sábado (19) a própria AGU levou a proposta de acordo ao tribunal. As entidades apontaram lacunas na regulamentação e dificuldades operacionais. Segundo pesquisa citada pelo ministro, até 17 de dezembro 43% das empresas fora do Simples ainda não destacavam a CBS em todos os documentos fiscais.",
+        "O ministro também mandou adotar medidas para reduzir o impacto do adiamento nas contas públicas de 2027, e definiu que o ano será prioritariamente de orientação aos contribuintes e correção de inconsistências, sem prejuízo da cobrança a partir de março."
+      ],
+      "bolso": "Para o consumidor, nada muda na etiqueta em janeiro: os impostos cobrados seguem os mesmos. Se você tem um pequeno negócio fora do Simples, use os dois meses extras para revisar o cadastro de produtos e o sistema de nota fiscal com o contador, porque o ministro avisou que não haverá nova prorrogação.",
+      "fontes": [
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/brasil/stf-homologa-acordo-com-governo-e-adia-inicio-da-reforma-tributaria-para-marco-de-2027/"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://otempo.com.br/politica/judiciario/2026/12/21/toffoli-homologa-acordo-do-governo-lula-e-adia-cobranca-de-cbs-e-ibs-para-marco-de-2027"
+        }
+      ]
+    },
+    {
+      "slug": "focus-selic-2027-inflacao-sobe",
+      "editoria": "Juros e inflação",
+      "titulo": "Mercado promete juro um pouco menor em 2027. A inflação, essa não recebeu o recado",
+      "linha_fina": "Focus corta Selic esperada para o fim de 2027 de 13% para 12,75%, mas eleva o IPCA do ano que vem para 5,38%; prévia de dezembro sai na quarta",
+      "img": "calculadora-20261221.jpg",
+      "img_url": "https://images.unsplash.com/photo-1631511258193-252ab3da6b8b?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O boletim Focus divulgado pelo Banco Central nesta segunda-feira (21) trouxe a primeira redução em semanas na Selic esperada para o fim de 2027: de 13% para 12,75% ao ano. Hoje a taxa está em 13,75%, mantida pelo Copom em 9 de dezembro.",
+        "Ao mesmo tempo, os analistas subiram a projeção de inflação para 2027, de 5,32% para 5,38%, bem acima do teto da meta, de 4,5%. Para 2026, a estimativa ficou parada em 5,20%, e para 2028 subiu de 4,02% para 4,07%.",
+        "O próximo teste vem na quarta-feira (23), quando o IBGE divulga o IPCA-15 de dezembro. O consenso do mercado aponta aceleração de 0,22% em novembro para 0,67% no mês, levando a taxa em 12 meses de 4,64% para 5,07%."
+      ],
+      "bolso": "Juro alto por mais tempo significa crédito caro em 2027. Se for parcelar compra de fim de ano, compare o custo efetivo total (CET) e prefira pagar à vista com desconto. Quem tem dívida no rotativo do cartão ou no cheque especial deve priorizar trocá-la por uma linha mais barata.",
+      "fontes": [
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-141-fecha-167-mil-pontos-impulso-externo/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://spacemoney.com.br/economia/indicadores-economicos/focus-ipca-2026-mediana-acima-da-meta"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/ibovespa-acompanha-boletim-focus-e-marco-da-ia-no-congresso-hoje"
+        }
+      ]
+    },
+    {
+      "slug": "arrecadacao-recorde-novembro",
+      "editoria": "Contas públicas",
+      "titulo": "Recorde de arrecadação em novembro: o Leão nunca comeu tão bem, e o rombo continua lá",
+      "linha_fina": "Governo federal recolheu R$ 253,9 bilhões no mês, alta real de 6,8%; sem receitas extraordinárias e o imposto sobre petróleo, o avanço seria de 2,8%",
+      "img": "congresso-20261221.jpg",
+      "img_url": "https://images.unsplash.com/photo-1782257261209-5c76e97c083f?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "A arrecadação federal somou R$ 253,923 bilhões em novembro, crescimento real de 6,8% sobre o mesmo mês de 2025, segundo dados divulgados pela Receita Federal na sexta-feira (18). É o maior valor para um mês de novembro na série histórica.",
+        "Só as receitas administradas pela Receita chegaram a R$ 242,6 bilhões, alta real de 8%. Pesaram R$ 8 bilhões em pagamentos atípicos de IRPJ e CSLL e R$ 3,6 bilhões do imposto de exportação sobre petróleo bruto, cobrança temporária criada em março. Sem esses dois fatores, segundo a própria Receita, a alta real teria sido de 2,8%.",
+        "O Imposto de Renda retido sobre rendimentos de capital subiu 18,5% acima da inflação, puxado pela renda fixa e pela nova tributação de dividendos. Já o Imposto de Importação e o IPI vinculado cresceram 27%.",
+        "Com o caixa batendo recorde atrás de recorde, a conversa em Brasília continua sendo sobre como arrecadar mais, quase nunca sobre como gastar menos."
+      ],
+      "bolso": "Recorde de arrecadação não vira desconto para ninguém. Na prática, guarde comprovantes de despesas dedutíveis (saúde, educação, previdência privada) desde já para reduzir o imposto na declaração de 2027, e confira se o seu informe de rendimentos inclui a nova tributação de dividendos, caso receba.",
+      "fontes": [
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/economia/arrecadacao-federal-sobe-68-novembro-recorde/"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro"
+        }
+      ]
+    },
+    {
+      "slug": "etanol-sobe-10-estados",
+      "editoria": "Seu bolso",
+      "titulo": "Etanol sobe de novo antes do Natal. Ainda compensa em 8 estados e no DF, por enquanto",
+      "linha_fina": "Média nacional vai a R$ 4,38 o litro; Pernambuco lidera a alta da semana com 5,81%",
+      "img": "bomba-20261221.jpg",
+      "img_url": "https://images.unsplash.com/photo-1709536240401-58dff8e8d597?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O preço médio do etanol hidratado subiu em 10 estados e no Distrito Federal na semana de 13 a 19 de dezembro, segundo levantamento da ANP compilado pelo AE-Taxas. Caiu em oito estados e ficou estável em sete.",
+        "Na média nacional, o litro passou de R$ 4,37 para R$ 4,38. A maior alta foi em Pernambuco, de 5,81%, de R$ 4,65 para R$ 4,92. A maior queda foi no Amazonas, de 6,26%. Em São Paulo, o preço ficou estável em R$ 4,23.",
+        "O etanol continua mais vantajoso que a gasolina em oito estados e no DF, onde custa até 70% do preço da gasolina. As melhores relações estão em Mato Grosso (64,03%), Mato Grosso do Sul (65,05%) e São Paulo (66,41%). Na média do país, a paridade ficou em 67,91%."
+      ],
+      "bolso": "Faça a conta antes de abastecer: divida o preço do etanol pelo da gasolina. Se der até 0,70, o etanol tende a compensar na maioria dos carros flex. Com a gasolina perto do fim do imposto zerado em 31 de dezembro, vale acompanhar os preços do seu posto nos primeiros dias de janeiro.",
+      "fontes": [
+        {
+          "nome": "Canal Rural",
+          "url": "https://www.canalrural.com.br/economia/preco-do-etanol-sobe-em-10-estados-e-no-df-diz-anp-2/"
+        },
+        {
+          "nome": "Diário do Grande ABC",
+          "url": "https://www.dgabc.com.br/Noticia/4375592/anp-preco-do-etanol-sobe-em-10-estados-e-no-df-cai-em-8-e-fica-estavel-em-7"
+        }
+      ]
+    },
+    {
+      "slug": "ibovespa-sobe-dolar-estavel",
+      "editoria": "Mercado",
+      "titulo": "Bolsa sobe 1,4% embalada por Nova York. Analistas avisam: é alívio, não virada",
+      "linha_fina": "Ibovespa volta aos 167 mil pontos em pregão esvaziado pelas festas; dólar fecha praticamente estável, a R$ 5,66",
+      "img": "grafico-20261221.jpg",
+      "img_url": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Ibovespa fechou esta segunda-feira (21) em alta de 1,41%, aos 167.388 pontos, interrompendo uma sequência de quedas. O volume foi de R$ 22,4 bilhões, reduzido pela proximidade das festas. O dólar à vista terminou em R$ 5,656, leve queda de 0,06%, a terceira baixa seguida.",
+        "O movimento acompanhou as bolsas americanas, que subiram pela quarta sessão consecutiva. A maior alta do dia foi da CSN (+15,59%), em recuperação após quedas recentes. Na ponta negativa ficaram Assaí (-6,27%) e Magazine Luiza (-1,56%), o que analistas associam a preocupações com o consumo.",
+        "Para o Andbank, a alta parece mais alívio externo do que mudança de tendência. A semana é curta: a B3 não abre na quinta (24) nem na sexta (25), e a quarta (23) concentra o IPCA-15 de dezembro e o índice de preços PCE nos Estados Unidos."
+      ],
+      "bolso": "Pregão com pouca liquidez amplia oscilações de um dia. Se você investe, evite decidir com base em um único dia de alta ou queda e lembre que nada aqui é recomendação de investimento. Para quem vai viajar ao exterior, o dólar perto de R$ 5,66 ainda pede compras parceladas de moeda para diluir o risco.",
+      "fontes": [
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-141-fecha-167-mil-pontos-impulso-externo/"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/ibovespa-acompanha-boletim-focus-e-marco-da-ia-no-congresso-hoje"
+        }
+      ]
+    },
+    {
+      "slug": "recuperacao-judicial-falencias-2026",
+      "editoria": "Empresas",
+      "titulo": "Com juro de 13,75%, 3,3 mil empresas pediram socorro na Justiça só em 2026",
+      "linha_fina": "Recuperações judiciais, extrajudiciais e falências somam 15,3 mil companhias e mais de R$ 250 bilhões em dívidas listadas",
+      "img": "galpao-20261221.jpg",
+      "img_url": "https://images.unsplash.com/photo-1694885169342-909981fb408a?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Brasil fecha 2026 com 15,3 mil empresas em recuperação judicial, recuperação extrajudicial ou falência, segundo levantamento da PreservaCred divulgado pelo Estadão/Broadcast. Os pedidos somam mais de R$ 250 bilhões em dívidas listadas, considerando registros na Justiça até 15 de dezembro.",
+        "São cerca de 9,2 mil empresas em recuperação judicial, alta de 29%, e 6,1 mil em falência, alta de 25%. Os novos pedidos saltaram de 1,4 mil em 2024 para 2,2 mil em 2025 e 3,3 mil em 2026.",
+        "Entre os maiores passivos estão Raízen (R$ 64,8 bilhões, extrajudicial), Braskem (R$ 56,5 bilhões, extrajudicial), Oi (R$ 44,8 bilhões, falência) e Casas Bahia (R$ 28,3 bilhões, recuperação judicial). O agronegócio aparece em 26% dos pedidos.",
+        "As empresas citam endividamento alto com falta de liquidez (86%) e juros e custo do crédito (66%) como principais motivos. Caixa, Banco do Brasil e Bradesco são os maiores credores, com R$ 22,6 bilhões a receber somados."
+      ],
+      "bolso": "Se você é fornecedor ou presta serviço para uma empresa em recuperação, acompanhe o processo e habilite seu crédito na lista de credores dentro do prazo. Antes de pagar adiantado por um produto ou serviço caro, pesquise se a empresa está em recuperação judicial no site do tribunal do seu estado.",
+      "fontes": [
+        {
+          "nome": "Times Brasil / Estadão Conteúdo",
+          "url": "https://timesbrasil.com.br/brasil/judiciario/recuperacao-judicial/recuperacao-judicial-falencia-empresas-2026/"
+        }
+      ]
+    },
+    {
+      "slug": "trabuco-deixa-bradesco-fazenda",
+      "editoria": "Empresas",
+      "titulo": "Banqueiro de carreira vai cuidar do caixa do governo: Trabuco troca o Bradesco pela Fazenda",
+      "linha_fina": "Presidente do conselho do banco desde 2017 renunciou na sexta para assumir o ministério em 2027; Alexandre Glüher fica no lugar",
+      "img": "predio-20261221.jpg",
+      "img_url": "https://images.unsplash.com/photo-1554469384-e58fac16e23a?fm=jpg&q=85&w=1600",
+      "credito": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "Luiz Carlos Trabuco Cappi renunciou na sexta-feira (18) à presidência do conselho de administração do Bradesco e da Bradespar, posto que ocupava desde outubro de 2017. Ele foi escolhido para comandar o Ministério da Fazenda a partir de 2027 e também deixou os cargos nas empresas controladoras do banco e nos comitês de assessoramento.",
+        "Funcionário de carreira, Trabuco entrou no Bradesco aos 17 anos como escriturário e foi presidente-executivo de 2009 a 2018. Pelo estatuto, o vice-presidente do conselho, Alexandre da Silva Glüher, com cerca de cinco décadas de banco e passagem como diretor financeiro e de riscos, assumiu o comando do colegiado. Maurício Machado de Minas passa a ser o vice.",
+        "A troca coloca um executivo do sistema financeiro à frente de uma pasta que herda inflação acima da meta e Selic de 13,75%. O desafio de convencer Brasília a gastar menos não costuma constar em nenhum manual de banco."
+      ],
+      "bolso": "Para quem tem conta, cartão ou investimento no Bradesco, nada muda: a troca é no conselho, não nos contratos. Fique atento, em 2027, aos primeiros anúncios da nova equipe econômica sobre gastos e impostos, que afetam juros e o preço do crédito.",
+      "fontes": [
+        {
+          "nome": "Bloomberg Línea",
+          "url": "https://bloomberglinea.com.br/negocios/trabuco-deixa-board-do-bradesco-e-da-bradespar-para-assumir-fazenda-gluher-assume"
+        },
+        {
+          "nome": "Money Times",
+          "url": "https://moneytimes.com.br/bradesco-bbdc4-trabuco-ja-tem-um-sucessor-veja-quem-assume"
+        }
+      ]
+    }
+  ]
+}
